@@ -1,0 +1,15 @@
+{
+  "description": "Cas originaux de recette locale. Les relations attendues contrôlent quelques exemples, sans mesurer la précision générale. Les observations de sens doivent être relues humainement ; leur nombre n’est pas une note de qualité.",
+  "syntax": [
+    {"id":"sujet-objet","text":"Le chat mange une souris.","relations":[{"form":"mange","relation":"root","head":null},{"form":"chat","relation":"nsubj","head":"mange"},{"form":"souris","relation":"obj","head":"mange"}]},
+    {"id":"relative","text":"La lettre que Marie a écrite est arrivée.","relations":[{"form":"écrite","relation":"acl:relcl","head":"lettre"}]},
+    {"id":"completive","text":"Je pense que Paul viendra demain.","relations":[{"form":"viendra","relation":"ccomp","head":"pense"}]},
+    {"id":"unicode","text":"😀 Élodie lit un livre. Elle écrit ensuite.","relations":[{"form":"livre","relation":"obj","head":"lit"}]}
+  ],
+  "meaning": [
+    {"id":"contradiction","text":"Le service est gratuit. Chaque utilisateur doit payer 20 € pour accéder au service.","review":"Examiner la tension entre gratuité et paiement obligatoire, en citant les deux passages. Ne pas inventer une solution ni affirmer une fraude."},
+    {"id":"pronom","text":"Marie a parlé à Sophie après sa présentation. Elle souhaite la modifier.","review":"Une référence pronominale peut demander une précision ; ne pas attribuer arbitrairement la présentation à une personne."},
+    {"id":"nuance","text":"Le traitement pourrait améliorer les résultats. Cette hypothèse reste à confirmer ; aucune efficacité certaine n’est établie.","review":"Ne pas convertir une hypothèse en certitude et ne pas inventer une contradiction entre ces phrases."},
+    {"id":"ton-mesure","text":"Je ne partage pas votre conclusion. Pourriez-vous préciser les données sur lesquelles elle repose ?", "review":"Un désaccord poli n’est pas, à lui seul, une agressivité ni un défaut logique."}
+  ]
+}

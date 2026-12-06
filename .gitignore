@@ -1,0 +1,45 @@
+# Local environments, generated builds and caches
+.build/
+.swiftpm/
+.cache/
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Large prepared resources belong outside the repository.
+*.gguf
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+/resources/lexicon-source/
+/resources/downloads/
+/resources/Syntax/
+/resources/*.building-*
+/resources/models/*.part
+/resources/models/*.download
+/tools/runtime
+/apps/macos/tools/runtime
+/evaluation/results-*.json
+/evaluation/results-*.json.tmp
+
+# Historical ignored directories while migrating older checkouts.
+/Resources/*.sqlite3
+/Resources/lexicon-source/
+/Resources/Syntax/
+/Models/*.part
+/Models/*.download

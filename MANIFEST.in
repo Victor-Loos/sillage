@@ -1,0 +1,8 @@
+include _build.py LICENSE COPYING README.md
+include apps/server/README.md
+recursive-include engine/sillage *.py
+recursive-include engine/vendor *.py *.json *.txt Dockerfile
+recursive-include apps/server/sillage_server *.py *.html *.css *.js *.mjs *.svg
+include resources/guides-fr.json resources/CC-BY-SA-4.0.txt resources/LEXICON-NOTICE.txt resources/lexicon-source.json
+prune engine/vendor/**/__pycache__
+global-exclude *.pyc *.sqlite3 *.gguf

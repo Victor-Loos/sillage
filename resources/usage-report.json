@@ -1,0 +1,95 @@
+{
+  "builder": "Sillage prepare-usage-index.py v1",
+  "complete": true,
+  "counts": {
+    "entries_scanned": 2112393,
+    "entries_with_examples": 333249,
+    "examples_over_text_limit": 9,
+    "examples_over_token_limit": 143,
+    "examples_without_tokens": 42,
+    "postings": 16481591,
+    "referenced_examples": 613355,
+    "sentences": 721031
+  },
+  "database_bytes": 438042624,
+  "database_sha256": "33c579a9e9d55c4f2072cce08df0053ed59700041e69a6068c59fd43c20edfb4",
+  "lexicon_fingerprint": "82d9dc537c9b2c9b063caa43cc904ae389e99a3e88381a44512741ac03edc3c5",
+  "lexicon_identity": {
+    "bytes": 3704569856,
+    "counts": {
+      "aliases": 9198388,
+      "antonyms": 21791,
+      "declared_forms": 5763151,
+      "definitions": 2658914,
+      "distinct_headwords": 2035520,
+      "entries": 2112393,
+      "examples": 721248,
+      "form_entries": 1549949,
+      "lemma_links": 1561477,
+      "rhyme_pairs": 3766302,
+      "searchable_words": 6855759,
+      "senses": 2657553,
+      "skipped_other_languages": 5384796,
+      "source_records": 7497189,
+      "synonyms": 154391,
+      "words_with_rhymes": 3737717
+    },
+    "schema_version": 1,
+    "source": {
+      "archive_bytes": 736596796,
+      "attribution": "Contributeurs du Wiktionnaire francophone ; extraction Kaikki / Wiktextract (Tatu Ylonen et contributeurs)",
+      "dump_date": "2026-10-01",
+      "extraction_date": "2026-10-20",
+      "history_url": "https://fr.wiktionary.org/w/index.php?title={word}&action=history",
+      "id": "frwiktionary-kaikki",
+      "language": "fr",
+      "license": "CC BY-SA 4.0",
+      "license_statement_url": "https://fr.wiktionary.org/wiki/Wiktionnaire:Licence",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "metadata_url": "https://kaikki.org/frwiktionary/rawdata.html",
+      "modifications": "Filtrage lang_code=fr ; projection du protocole ; indexation sans accents, formes et rimes phonétiques ; notices brutes conservées.",
+      "name": "Wiktionnaire français — contributeurs ; extraction Kaikki / Wiktextract",
+      "notice": "URL mutable ; le SHA-256 fait foi. Conserver cette archive locale pour reproduire exactement cette version.",
+      "retrieved_date": "2026-10-22",
+      "sha256": "3400def4f463dbbdea4b7093c0a7c3da80f7578b596f5d4d5b30aeed06a46bf9",
+      "source_url": "https://fr.wiktionary.org/",
+      "url": "https://kaikki.org/frwiktionary/raw-wiktextract-data.jsonl.gz",
+      "wiktextract_commits": [
+        "c1bb342",
+        "6f96ddf"
+      ]
+    }
+  },
+  "limits": {
+    "distinct_tokens_per_example": 128,
+    "query_examples": 1000,
+    "record_bytes": 4194304,
+    "text_characters": 2000
+  },
+  "method": "Exemples bruts racine/sens ; dédoublonnés par texte dans chaque notice ; doublons entre notices conservés ; tokens Unicode de lettres de 2 à 64 caractères, NFC puis normalize du lexique ; aucune lemmatisation ni statistique éditoriale.",
+  "source": {
+    "archive_bytes": 736596796,
+    "attribution": "Contributeurs du Wiktionnaire francophone ; extraction Kaikki / Wiktextract (Tatu Ylonen et contributeurs)",
+    "dump_date": "2026-10-01",
+    "extraction_date": "2026-10-20",
+    "history_url": "https://fr.wiktionary.org/w/index.php?title={word}&action=history",
+    "id": "frwiktionary-kaikki",
+    "language": "fr",
+    "license": "CC BY-SA 4.0",
+    "license_statement_url": "https://fr.wiktionary.org/wiki/Wiktionnaire:Licence",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "metadata_url": "https://kaikki.org/frwiktionary/rawdata.html",
+    "modifications": "Filtrage lang_code=fr ; projection du protocole ; indexation sans accents, formes et rimes phonétiques ; notices brutes conservées.",
+    "name": "Wiktionnaire français — contributeurs ; extraction Kaikki / Wiktextract",
+    "notice": "URL mutable ; le SHA-256 fait foi. Conserver cette archive locale pour reproduire exactement cette version.",
+    "retrieved_date": "2026-10-22",
+    "sha256": "3400def4f463dbbdea4b7093c0a7c3da80f7578b596f5d4d5b30aeed06a46bf9",
+    "source_url": "https://fr.wiktionary.org/",
+    "url": "https://kaikki.org/frwiktionary/raw-wiktextract-data.jsonl.gz",
+    "wiktextract_commits": [
+      "c1bb342",
+      "6f96ddf"
+    ]
+  },
+  "version": 1
+}

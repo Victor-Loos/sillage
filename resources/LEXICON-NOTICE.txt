@@ -1,0 +1,69 @@
+SILLAGE — DONNÉES LEXICALES ET GUIDES
+
+1. Wiktionnaire français / Kaikki / Wiktextract
+
+Les notices de langue française sont issues des contributions au Wiktionnaire
+francophone, extraites par Kaikki / Wiktextract (Tatu Ylonen et contributeurs).
+Source originale et historique des auteurs :
+  https://fr.wiktionary.org/
+  https://fr.wiktionary.org/w/index.php?title=MOT&action=history
+Le lien de chaque mot est inclus dans LexicalEntry.sourceURL ; depuis cette page,
+l’onglet « Voir l’historique » donne accès aux contributions des auteurs.
+
+Archive de données :
+  https://kaikki.org/frwiktionary/raw-wiktextract-data.jsonl.gz
+Métadonnées d’extraction :
+  https://kaikki.org/frwiktionary/rawdata.html
+Dump : 2026-10-01. Extraction annoncée : 2026-10-20. Acquisition : 2026-10-22.
+Empreinte, taille et révisions de l’extracteur : Resources/lexicon-source.json.
+
+Licence de diffusion retenue pour le texte lexical :
+  Creative Commons Attribution — Partage dans les mêmes conditions 4.0 International
+  CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+  Texte intégral : Resources/CC-BY-SA-4.0.txt
+Déclaration du Wiktionnaire :
+  https://fr.wiktionary.org/wiki/Wiktionnaire:Licence
+Les contributions antérieures au 7 juin 2023 étaient sous CC BY-SA 3.0 ; la
+déclaration actuelle du Wiktionnaire indique CC BY-SA 4.0. L’avis générique de
+Kaikki mentionne aussi la GFDL ; cette distribution utilise la voie CC BY-SA 4.0
+et ne revendique pas une double licence GFDL pour chaque notice.
+
+Transformations par Sillage : sélection stricte lang_code=fr, indexation et
+normalisation pour la recherche, relations entre formes et lemmes, indexation
+phonétique des rimes, projection des notices vers le protocole de l’application.
+Les notices JSON originales sélectionnées restent conservées sans perte dans
+entries.payload (zlib). Les références des exemples sont conservées.
+Cette adaptation de données est distribuée sous CC BY-SA 4.0 ; conserver cet avis,
+l’attribution, les liens de source et la licence lors de sa redistribution.
+
+Les citations d’œuvres reproduites dans les exemples conservent leurs références
+et leur statut propre. La licence du Wiktionnaire ne signifie pas que l’œuvre
+citée entière est placée sous CC BY-SA. Aucune vérification individuelle des
+droits de chaque citation n’a été réalisée par Sillage.
+Les URL d’enregistrements et autres métadonnées sont conservées dans le JSON brut,
+mais aucun média audio ou image n’est téléchargé ou distribué ici. Les fichiers
+Wikimedia Commons ont leurs licences propres et ne sont pas couverts globalement
+par cet avis sur le texte.
+
+Citation recommandée par Kaikki pour un usage académique :
+Tatu Ylonen, « Wiktextract: Wiktionary as Machine-Readable Structured Data »,
+Proceedings of LREC 2022, p. 1317–1325, Marseille, 20–25 juin 2022.
+
+2. Guides linguistiques Sillage
+
+Resources/guides-fr.json : textes et exemples originaux rédigés pour Sillage,
+2026. Attribution : Sillage, guides linguistiques, 2026.
+Diffusion : CC BY-SA 4.0, même lien et même texte de licence que ci-dessus.
+Les références OQLF, Académie française et autres sources éventuelles servent à
+vérifier des règles ; leurs articles ne sont pas reproduits ni redistribués.
+
+3. Code
+
+Les fichiers Python suivent la licence du code du projet (LICENSE / COPYING),
+distincte de la licence des données et des guides. Aucun contenu, dictionnaire,
+guide ou asset propriétaire d’Antidote n’est utilisé. Aucun jeu de données Remède,
+service de synonymes tiers ou dictionnaire anglophone n’est incorporé.
+
+Données fournies en l’état, sans garantie d’exhaustivité ou d’exactitude.
+Le rapport Resources/lexicon-report.json décrit la couverture mesurée ; les
+limites des recherches et de l’extraction sont décrites dans docs/LEXICON.md.

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "lexique": {
+    "id": "Lexique383",
+    "name": "Lexique 3.83",
+    "url": "https://www.lexique.org/databases/Lexique383/Lexique383.tsv",
+    "sha256": "637ba37a767a66679c48371d673ece50cbf541b49a4e40e598963d4f3fbce52b",
+    "bytes": 25850780,
+    "retrieved_date": "2026-10-23",
+    "documentation_url": "https://openlexicon.fr/datasets-info/Lexique383/README-Lexique.html",
+    "manual_url": "https://openlexicon.fr/datasets-info/Lexique383/Manuel_Lexique.3.pdf",
+    "documentation_sha256": "196c28d8ac0de487fafaf87837e759c57b42af127b4780837e9f6eedd17dd7d0",
+    "manual_sha256": "5fdf100c650cc001e090d9373911aceeefada8baa3e46cdcb5a8c35668330269",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_statement_url": "https://openlexicon.fr/datasets-info/Lexique383/README-Lexique.html#license",
+    "attribution": "Boris New, Christophe Pallier et collaborateurs ; Lexique 3.83 / OpenLexicon",
+    "publications": [
+      "New, Pallier, Brysbaert & Ferrand (2004), Lexique 2: A New French Lexical Database, BRMIC 36(3), 516–524.",
+      "New, Brysbaert, Véronis & Pallier (2007), The use of film subtitles to estimate word frequencies, Applied Psycholinguistics 28(4), 661–677, doi:10.1017/S014271640707035X."
+    ],
+    "frequency_unit": "occurrences per million corpus tokens",
+    "frequency_columns": {
+      "books": "freqlivres",
+      "subtitles": "freqfilms2",
+      "lemma_books": "freqlemlivres",
+      "lemma_subtitles": "freqlemfilms2"
+    },
+    "notice": "La page OpenLexicon de cette version annonce CC BY-SA 4.0. Le bandeau générique lexique.org annonce une autre licence ; la notice versionnée OpenLexicon est conservée comme référence de la version 3.83. URL mutable : le SHA-256 fait foi."
+  },
+  "wiktionnaire": {
+    "manifest": "lexicon-source.json",
+    "sha256": "3400def4f463dbbdea4b7093c0a7c3da80f7578b596f5d4d5b30aeed06a46bf9",
+    "license": "CC BY-SA 4.0",
+    "notice": "Payloads originaux conservés dans lexicon.sqlite3 ; aucune nouvelle extraction réseau."
+  },
+  "feature_reference": "https://www.antidote.info/fr/documentation/guide-utilisation/les-dictionnaires/recherche/la-recherche-par-criteres"
+}

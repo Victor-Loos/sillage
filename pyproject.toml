@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77,<83", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sillage-server"
+version = "1.0.0"
+description = "Aide à la rédaction en français : API HTTP, outils MCP et interface web"
+readme = "apps/server/README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "COPYING"]
+authors = [{name = "Sillage"}]
+dependencies = [
+  "fastapi==0.162.0",
+  "uvicorn==0.54.0",
+  "mcp==1.30.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0", "httpx==0.28.1", "build==1.6.1"]
+
+[project.scripts]
+sillage = "sillage_server.cli:main"
+
+[tool.setuptools]
+packages = ["sillage", "sillage_server"]
+package-dir = {sillage = "engine/sillage", sillage_server = "apps/server/sillage_server"}
+include-package-data = true
+
+[tool.setuptools.package-data]
+sillage_server = ["web/*.html", "web/*.js", "web/*.mjs", "web/*.css", "web/assets/*"]
+
+[tool.setuptools.cmdclass]
+build_py = "_build.BuildPy"
+
+[tool.pytest.ini_options]
+pythonpath = ["engine", "apps/server"]
+testpaths = ["tests/server"]

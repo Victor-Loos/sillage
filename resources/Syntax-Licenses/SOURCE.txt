@@ -1,0 +1,66 @@
+Sillage — ressources syntaxiques françaises
+
+Moteur : spaCy 3.8.7, Explosion, licence MIT.
+Source : https://github.com/explosion/spaCy/tree/v3.8.7
+Distribution : https://pypi.org/project/spacy/3.8.7/
+La notice MIT exacte de la roue est conservée dans LICENSE-spaCy.txt.
+
+Modèle : fr_core_news_md 3.8.0, Explosion, licence LGPL-LR.
+Source et sommes publiées :
+https://github.com/explosion/spacy-models/releases/tag/fr_core_news_md-3.8.0
+Roue d’origine :
+https://github.com/explosion/spacy-models/releases/download/fr_core_news_md-3.8.0/fr_core_news_md-3.8.0-py3-none-any.whl
+SHA256 : 8a70d090a54ef77525c3ffa6a6195b9d365f2cf369ae1cd84ede93f3d709079e
+Taille : 45836173 octets.
+Les poids, tokenizer, configuration et notices sont distribués sans modification.
+Les composants NER et senter ne sont pas chargés pour cet usage syntaxique.
+
+LICENSE et LICENSES_SOURCES sont copiés à l’identique depuis la roue vérifiée.
+LICENSES_SOURCES contient notamment le texte complet LGPL-LR du corpus Sequoia,
+ainsi que les notices WikiNER, lookups et vecteurs. La notice LICENSE officielle
+du modèle est préservée même si sa mise en forme amont est imparfaite.
+
+Sources d’apprentissage déclarées par l’éditeur :
+- UD French Sequoia v2.8 : Marie Candito, Djamé Seddah, Guy Perrier, Bruno Guillaume.
+  https://github.com/UniversalDependencies/UD_French-Sequoia
+  LGPL-LR.
+- WikiNER : Joel Nothman, Nicky Ringland, Will Radford, Tara Murphy, James R Curran.
+  https://figshare.com/articles/Learning_multilingual_named_entity_recognition_from_Wikipedia/5462500
+  CC BY 4.0 selon la notice du modèle.
+- spaCy lookups data : Explosion, MIT.
+  https://github.com/explosion/spacy-lookups-data
+- Explosion fastText Vectors (cbow, OSCAR Common Crawl + Wikipedia) : Explosion, CC0.
+  https://spacy.io
+
+URL, versions et SHA256 de chaque roue Python transitive : ../syntax-manifest.json.
+Leurs licences originales doivent rester présentes dans les *.dist-info du
+runtime embarqué. CPython conserve les notices de tools/prepare-python.py.
+Le préparateur et les poids restent accessibles et remplaçables ; aucun
+téléchargement n’est effectué lors de l’exécution de l’application.
+
+Profil précis ajouté : fr_dep_news_trf 3.8.0 (LGPL-LR), par défaut.
+Source : https://github.com/explosion/spacy-models/releases/tag/fr_dep_news_trf-3.8.0
+Roue : https://github.com/explosion/spacy-models/releases/download/fr_dep_news_trf-3.8.0/fr_dep_news_trf-3.8.0-py3-none-any.whl
+SHA256 : df243e539bbc365390744a411aa574fb03eb2ee2f948cf6149ad722c59ab419b
+Taille compressée : 397740844 octets ; modèle installé : 453463585 octets.
+fr_dep_news_trf-LICENSE et fr_dep_news_trf-LICENSES_SOURCES sont extraits
+sans modification de cette roue. La seconde notice contient UD French Sequoia
+v2.8 (LGPL-LR), spaCy lookups (MIT) et CamemBERT (MIT, Inria/Facebook 2020).
+Les poids et le tokenizer sont sérialisés dans transformer/model. Les chargeurs
+HF de la section initialize de la configuration amont servent à l’entraînement ;
+ils ne sont jamais appelés par Sillage. Aucun poids supplémentaire n’est téléchargé.
+
+Pile précise : spacy-curated-transformers 0.3.1, curated-transformers 0.1.1,
+curated-tokenizers 0.0.9 (MIT), Torch 2.6.0 (BSD-3-Clause et notices groupées).
+Linux utilise exclusivement la roue 2.6.0+cpu, publiée avec son empreinte SHA256 dans
+https://download.pytorch.org/whl/cpu/torch/ ; aucune dépendance CUDA n’est incluse.
+macOS arm64 utilise la roue officielle PyPI. Aucun binaire Torch 2.6.0 cp312
+macOS x86_64 n’est publié : cette pile précise ne prend pas Intel en charge.
+Le profil balanced reste disponible explicitement sur Intel.
+Les notices exactes des ajouts sont conservées ici et dans les dist-info embarqués.
+provenance.json donne les URL primaires et les sommes des notices. Le manifest
+schéma 2 épingle chaque artefact et conserve les 42 roues balanced initiales.
+
+La roue SentencePiece 0.2.0 ne contient pas sa notice. Le fichier
+sentencepiece-LICENSE est conservé depuis le tag amont v0.2.0 ; son URL
+et son SHA256 figurent dans provenance.json.

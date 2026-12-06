@@ -1,0 +1,10 @@
+Ministral 3 8B Instruct 2512 GGUF, par Mistral AI
+Source officielle : https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF/tree/0102285ad796bd99af90f58de616092e5630e970
+Révision : 0102285ad796bd99af90f58de616092e5630e970
+Licence déclarée dans le README officiel : Apache-2.0.
+README.upstream.md est une copie intégrale non modifiée de la model card.
+LICENSE-2.0.txt est le texte Apache 2.0 référencé par cette model card.
+Le dépôt GGUF à cette révision ne fournit aucun fichier NOTICE ni LICENSE séparé.
+Ce fichier décrit la provenance pour Sillage ; ce n’est pas une notice amont.
+Les poids quantifiés sont redistribués sans modification par Sillage.
+Le projecteur de vision n’est pas utilisé ; la reformulation est textuelle.

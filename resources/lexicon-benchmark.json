@@ -1,0 +1,107 @@
+{
+  "entries": 2112393,
+  "database_bytes": 3704569856,
+  "python": "3.12.3",
+  "sqlite": "3.45.1",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "repeat": 3,
+  "cache_note": "Premier appel dans ce processus ; cache disque OS potentiellement chaud après import. Limite 30, pas un test de cache disque froid.",
+  "results": [
+    {
+      "mode": "lookup",
+      "query": "bonjour",
+      "returned": 3,
+      "first_ms": 1.938,
+      "median_ms": 1.938,
+      "max_ms": 2.038
+    },
+    {
+      "mode": "lookup",
+      "query": "chevaux",
+      "returned": 5,
+      "first_ms": 3.981,
+      "median_ms": 3.916,
+      "max_ms": 3.981
+    },
+    {
+      "mode": "lookup",
+      "query": "irions",
+      "returned": 5,
+      "first_ms": 4.767,
+      "median_ms": 4.483,
+      "max_ms": 4.767
+    },
+    {
+      "mode": "prefix",
+      "query": "ecol",
+      "returned": 30,
+      "first_ms": 0.338,
+      "median_ms": 0.108,
+      "max_ms": 0.338
+    },
+    {
+      "mode": "prefix",
+      "query": "a",
+      "returned": 30,
+      "first_ms": 0.131,
+      "median_ms": 0.092,
+      "max_ms": 0.131
+    },
+    {
+      "mode": "contains",
+      "query": "constitution",
+      "returned": 30,
+      "first_ms": 27.252,
+      "median_ms": 24.078,
+      "max_ms": 27.252
+    },
+    {
+      "mode": "contains",
+      "query": "éco",
+      "returned": 30,
+      "first_ms": 4.112,
+      "median_ms": 1.862,
+      "max_ms": 4.112
+    },
+    {
+      "mode": "contains",
+      "query": "zx",
+      "returned": 1,
+      "first_ms": 0.391,
+      "median_ms": 0.081,
+      "max_ms": 0.391
+    },
+    {
+      "mode": "contains",
+      "query": "e",
+      "returned": 30,
+      "first_ms": 0.52,
+      "median_ms": 0.508,
+      "max_ms": 0.52
+    },
+    {
+      "mode": "rhyme",
+      "query": "amour",
+      "returned": 30,
+      "first_ms": 12.857,
+      "median_ms": 5.189,
+      "max_ms": 12.857
+    },
+    {
+      "mode": "rhyme",
+      "query": "pont",
+      "returned": 30,
+      "first_ms": 57.959,
+      "median_ms": 3.344,
+      "max_ms": 57.959
+    },
+    {
+      "mode": "anagram",
+      "query": "niche",
+      "returned": 8,
+      "first_ms": 0.203,
+      "median_ms": 0.056,
+      "max_ms": 0.203
+    }
+  ]
+}

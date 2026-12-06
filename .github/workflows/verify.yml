@@ -1,0 +1,63 @@
+name: "Vérification Sillage : moteur, serveur et macOS"
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engine-server:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Dépendances serveur
+        run: |
+          python -m pip install -r requirements.lock
+          python -m pip install -e '.[test]'
+      - name: Moteur partagé et transports
+        run: |
+          python -m unittest discover -s engine/tests -v
+          python -m pytest tests/server -q
+      - name: Interface web
+        run: |
+          node --check apps/server/sillage_server/web/app.js
+          node --test tests/web/*.test.mjs
+      - name: Fichiers destinés à la publication
+        run: python tools/check-publication.py
+      - name: Construction du paquet
+        run: python -m build
+      - name: Vérifier le paquet autonome hors du dépôt
+        run: |
+          python -m venv /tmp/sillage-wheel
+          /tmp/sillage-wheel/bin/pip install -r requirements.lock
+          /tmp/sillage-wheel/bin/pip install --no-deps dist/*.whl
+          cd /tmp
+          /tmp/sillage-wheel/bin/python -c "from sillage_server.service import SillageService; s=SillageService(); a=s.analyze_text('Les chat dorment.'); assert a['engine']['available']; assert a['issues']; assert s.get_guides()['articles']; s.close()"
+  native-macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Python utilisé par les tests Swift
+        run: |
+          PY="$(python3 -c 'import sys; print(sys.executable)')"
+          echo "Interprète retenu : $PY"
+          echo "SILLAGE_TEST_PYTHON=$PY" >> "$GITHUB_ENV"
+      - name: Moteur Python sans dépendances web
+        run: PYTHONPATH=engine python -c "from sillage import analysis; assert analysis.analyze('Les chat dorment.')['engine']['available']"
+      - name: Tests Swift et compilation macOS
+        run: |
+          swift test --package-path apps/macos
+          swift build --package-path apps/macos -c release
+      - name: Scripts de bundle et tests d’assemblage
+        run: |
+          bash -n apps/macos/tools/build-macos.sh
+          python -m unittest discover -s apps/macos/Tests -v

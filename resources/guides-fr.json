@@ -1,0 +1,1603 @@
+{
+  "language": "fr",
+  "title": "Guides linguistiques originaux de Sillage",
+  "version": 2,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Sillage, guides rédigés pour ce projet, 2026. Exemples originaux. Les références servent à vérifier les règles ; leurs articles ne sont pas reproduits.",
+  "articles": [
+    {
+      "id": "accord-sujet-verbe",
+      "aliases": [
+        "grammar.agreement"
+      ],
+      "title": "Accorder le verbe avec son sujet",
+      "category": "Grammaire",
+      "summary": "Repérer le noyau du sujet avant de choisir le nombre et la personne du verbe.",
+      "body": "Le verbe s’accorde avec le sujet, même si un complément, une parenthèse ou un pronom les sépare. Pour trouver ce sujet, demandez qui accomplit l’action ou de quoi l’on parle, puis repérez le nom qui commande le groupe. Dans « La liste des pièces manque », le noyau est « liste » ; le complément « des pièces » n’impose pas le pluriel. Le remplacement par un pronom aide : « elle manque ».\n\nDeux sujets unis par « et » appellent habituellement le pluriel. Avec « ou », le sens compte : l’exclusion d’une seule personne possible peut conduire au singulier, tandis qu’une action attribuable aux deux sujets appelle le pluriel. Les noms collectifs demandent aussi une lecture du sens : dans « une foule de visiteurs », l’accord peut privilégier l’ensemble ou les individus. Avec « la plupart des visiteurs », on emploie normalement le pluriel.\n\nDans une relative, « qui » transmet au verbe les traits de son antécédent : « moi qui réponds », « vous qui répondez ». En revanche, « c’est moi qui ai répondu » conserve « c’est » au singulier. Pour corriger une phrase longue, isolez d’abord chaque proposition et son sujet ; la proximité visuelle ne constitue pas une règle d’accord.",
+      "examples": [
+        "La boîte de documents reste sur la table.",
+        "La plupart des candidates ont confirmé leur présence.",
+        "C’est toi qui connais le chemin."
+      ],
+      "keywords": [
+        "sujet",
+        "verbe",
+        "collectif",
+        "qui",
+        "accord",
+        "pluriel"
+      ]
+    },
+    {
+      "id": "participe-passe",
+      "aliases": [
+        "grammar.participle",
+        "participe-passe-avoir"
+      ],
+      "title": "Le participe passé avec avoir",
+      "category": "Grammaire",
+      "summary": "Identifier le complément direct et sa position, sans accorder avec le sujet.",
+      "body": "Avec l’auxiliaire « avoir », le participe passé s’accorde en genre et en nombre avec le complément d’objet direct placé avant lui. Si ce complément suit le participe ou si le verbe n’en a pas, on ne fait pas cet accord. Dans « les cartes que j’ai reçues », « que » représente les cartes et précède « reçues ». Dans « j’ai reçu les cartes », le complément suit le participe. Le sujet « je » n’intervient pas dans cette décision.\n\nLe complément direct se construit sans préposition : on reçoit quelque chose, mais on parle à quelqu’un. Ainsi, « les personnes à qui j’ai parlé » ne déclenche aucun accord de « parlé ». Ne vous fiez pas seulement à une question en « quoi » : les compléments de durée, de mesure ou de prix ne sont pas toujours des objets directs. « Les trois heures que la réunion a duré » exprime une durée.\n\nCertains cas demandent une analyse supplémentaire : participe suivi d’un infinitif, pronom « en », verbe impersonnel. Avec « il a fallu », le participe demeure invariable. Avec « en » représentant à lui seul le complément direct, l’invariabilité est l’usage habituel : « des erreurs, j’en ai commis ». Une correction automatique doit donc expliquer la construction au lieu de chercher simplement un nom féminin avant le verbe.",
+      "examples": [
+        "Les notes que nous avons relues sont claires.",
+        "Nous avons relu les notes.",
+        "Les collègues auxquels elle a téléphoné sont arrivés."
+      ],
+      "keywords": [
+        "avoir",
+        "COD",
+        "objet direct",
+        "reçues",
+        "passé composé"
+      ]
+    },
+    {
+      "id": "participe-passe-etre",
+      "title": "Le participe passé avec être et à la voix passive",
+      "category": "Grammaire",
+      "summary": "Accorder avec le sujet, puis distinguer les constructions pronominales.",
+      "body": "Dans les temps composés construits avec « être », le participe passé s’accorde généralement avec le sujet : « les invitées sont arrivées ». À la voix passive, le même principe s’applique : « les lettres ont été envoyées ». Dans cette dernière phrase, « été » reste invariable ; c’est « envoyées », participe du verbe mis au passif, qui porte les marques du sujet.\n\nLe sujet peut suivre le verbe : « sont arrivées deux voyageuses » demande le même accord. Si le sujet comporte plusieurs noms, on raisonne sur l’ensemble coordonné. Pour un sujet « vous », le sens détermine les marques : une personne à laquelle on s’adresse avec politesse peut être « arrivée » ou « arrivé », malgré le pluriel apparent du pronom. Avec « on », l’accord du verbe reste à la troisième personne du singulier, mais le participe peut refléter les personnes effectivement désignées : « on est arrivées » si des femmes parlent d’elles-mêmes.\n\nLes verbes pronominaux emploient eux aussi « être », mais ils ne se résument pas à cette règle : « elles se sont parlé » demeure invariable. Il faut alors déterminer la fonction de « se » et l’existence d’un complément direct. Distinguez enfin le temps composé « elle est partie » de l’attribut « elle semble fatiguée », dont l’accord relève de l’adjectif.",
+      "examples": [
+        "Madame, vous êtes attendue à dix heures.",
+        "Les fenêtres ont été ouvertes.",
+        "On est revenus ensemble, ont expliqué les deux frères."
+      ],
+      "keywords": [
+        "être",
+        "passif",
+        "été",
+        "on",
+        "vous de politesse"
+      ]
+    },
+    {
+      "id": "verbes-pronominaux",
+      "title": "Accorder le participe des verbes pronominaux",
+      "category": "Grammaire",
+      "summary": "Distinguer se laver, se laver les mains et se parler.",
+      "body": "Tous les verbes pronominaux utilisent « être » aux temps composés ; leur participe ne s’accorde pourtant pas systématiquement avec le sujet. Avec un verbe occasionnellement pronominal, cherchez d’abord le complément direct. Dans « elles se sont lavées », « se » représente les personnes lavées et précède le participe : on accorde. Dans « elles se sont lavé les mains », le complément direct « les mains » suit le participe ; « se » a une valeur indirecte et « lavé » ne varie pas. Dans « les mains qu’elles se sont lavées », le complément direct est désormais antéposé.\n\nLes verbes construits avec un complément indirect gardent souvent un participe invariable : on parle à quelqu’un, donc « elles se sont parlé ». Même analyse pour « se téléphoner » et « se succéder ». La présence de deux personnes n’impose pas le pluriel au participe.\n\nLes verbes essentiellement pronominaux, comme « s’évanouir », et les emplois de sens passif, comme « ces maisons se sont vendues », s’accordent généralement avec le sujet. Il reste des exceptions lexicales : « elles se sont souvenues », mais « elles se sont plu ». Consultez la construction du verbe dans le dictionnaire lorsqu’un rapprochement avec sa forme simple change le sens. Enfin, « se faire » suivi d’un infinitif conserve « fait » invariable : « elles se sont fait entendre ».",
+      "examples": [
+        "Les voisines se sont rencontrées.",
+        "Les voisines se sont écrit.",
+        "Les messages qu’elles se sont écrits ont été conservés."
+      ],
+      "keywords": [
+        "réfléchi",
+        "réciproque",
+        "se",
+        "parlé",
+        "lavé",
+        "succédé"
+      ]
+    },
+    {
+      "id": "participe-infinitif",
+      "title": "Participe passé suivi d’un infinitif",
+      "category": "Grammaire",
+      "summary": "Comprendre qui accomplit l’action ; connaître les cas de fait et de laissé.",
+      "body": "Avec un participe de perception tel que « vu » ou « entendu », l’accord dépend de la fonction du complément placé avant. Dans « les musiciennes que j’ai entendues jouer », les musiciennes sont entendues et accomplissent l’action de jouer : le participe s’accorde. Dans « les œuvres que j’ai entendu jouer », les œuvres sont jouées ; elles ne constituent pas le complément direct de « entendu » dans la même construction, et le participe reste invariable. La seule présence d’un nom antéposé ne suffit donc pas.\n\n« Fait » immédiatement suivi d’un infinitif est toujours invariable, y compris à la forme pronominale : « les pièces qu’elle a fait réparer », « elles se sont fait accompagner ». Cette règle ne concerne pas « les pièces qu’elle a faites », où aucun infinitif ne suit.\n\nPour « laissé » suivi d’un infinitif, les rectifications de 1990 recommandent l’invariabilité dans tous les cas. L’accord traditionnel, fondé sur le rôle du complément, demeure admis : « les enfants qu’elle a laissés partir ». La graphie « les enfants qu’elle a laissé partir » est donc également correcte. Dans un document, choisissez une politique cohérente et ne présentez pas une variante admise comme une faute certaine.",
+      "examples": [
+        "Les choristes que j’ai vues entrer saluaient le public.",
+        "Les chansons que j’ai entendu interpréter étaient anciennes.",
+        "Elles se sont fait photographier."
+      ],
+      "keywords": [
+        "fait",
+        "laissé",
+        "1990",
+        "perception",
+        "vu",
+        "entendu"
+      ],
+      "references": [
+        "https://vitrinelinguistique.oqlf.gouv.qc.ca/21711/la-grammaire/le-verbe/accord-du-participe-passe/cas-particuliers-daccord-du-participe-passe/accord-du-participe-passe-laisse-suivi-dun-infinitif"
+      ]
+    },
+    {
+      "id": "infinitif-participe",
+      "title": "Distinguer -er, -é et -ez",
+      "category": "Orthographe",
+      "summary": "Remplacer le verbe par prendre ou pris pour éclairer la construction.",
+      "body": "Dans les verbes du premier groupe, l’infinitif en « -er », le participe en « -é » et certaines formes en « -ez » se prononcent de la même façon. La syntaxe permet de les distinguer. Après un verbe conjugué qui appelle un infinitif, on écrit « nous allons préparer ». Après « avoir » dans un temps composé, on écrit « nous avons préparé ». Avec le sujet « vous » au présent ou à l’impératif, on trouve « vous préparez », « préparez le dossier ».\n\nLe remplacement par un verbe dont les formes s’entendent différemment est utile : « nous allons prendre » correspond à l’infinitif ; « nous avons pris » correspond au participe ; « vous prenez » correspond au verbe conjugué. Ce test indique la forme de base, mais pas les marques d’accord du participe : « les fiches préparées » demandent encore de reconnaître le nom qualifié.\n\nAprès une préposition comme « pour », « sans » ou « avant de », on emploie généralement l’infinitif : « pour vérifier ». N’en faites pas une règle de voisinage absolue : dans « le travail est à moitié terminé », « à » appartient à « à moitié », et « terminé » reste un participe. Relisez toujours le groupe complet. À l’impératif singulier des verbes en « -er », l’absence habituelle de « s » mérite un contrôle distinct.",
+      "examples": [
+        "Vous pouvez envoyer le compte rendu.",
+        "Le compte rendu a été envoyé.",
+        "Envoyez le compte rendu avant midi."
+      ],
+      "keywords": [
+        "er",
+        "é",
+        "ez",
+        "infinitif",
+        "terminaison",
+        "prendre",
+        "pris"
+      ]
+    },
+    {
+      "id": "homophones-a-et",
+      "title": "À ou a ; et ou est ; ou ou où",
+      "category": "Orthographe",
+      "summary": "Utiliser les remplacements grammaticaux sans changer le sens de la phrase.",
+      "body": "« A » est une forme du verbe « avoir » : on peut généralement la remplacer par « avait » en adaptant le temps. « À » est une préposition et garde son accent grave, y compris dans une capitale : « À bientôt ». Dans « elle a pensé à répondre », les deux graphies ont des fonctions différentes. Le test doit porter sur chaque occurrence et non sur toute la phrase.\n\n« Est » appartient au verbe « être » ; le remplacement par « était » éclaire souvent son rôle. « Et » relie des mots ou des groupes : « le texte et les images ». Une coordination peut unir deux propositions complètes ; elle ne devient pas pour autant un verbe. Vérifiez aussi l’accord lorsque « et » rassemble deux sujets.\n\n« Ou » exprime une alternative ou une équivalence ; le remplacement par « ou bien » est souvent possible. « Où » introduit un lieu ou un moment : « la salle où nous travaillons », « le jour où elle viendra ». La graphie ne dépend donc pas seulement d’un lieu concret. Ces substitutions sont des outils de diagnostic, pas des corrections automatiques : une citation, un nom propre ou une phrase volontairement elliptique demande une lecture attentive. Gardez les accents dans les titres composés en capitales.",
+      "examples": [
+        "Il a rendez-vous à Lyon.",
+        "La lettre est prête et signée.",
+        "Tu peux venir lundi ou mardi, au moment où tu seras libre."
+      ],
+      "keywords": [
+        "homophones",
+        "à",
+        "a",
+        "et",
+        "est",
+        "ou",
+        "où",
+        "accent"
+      ]
+    },
+    {
+      "id": "homophones-ce-se",
+      "title": "Ce, se, ces, ses, c’est et s’est",
+      "category": "Orthographe",
+      "summary": "Séparer les démonstratifs, les possessifs et les constructions pronominales.",
+      "body": "« Ce » est un déterminant démonstratif devant un nom masculin singulier, ou un pronom dans « ce qui », « ce que », « ce sera ». « Se » est un pronom lié à un verbe pronominal : « elle se souvient ». Changer la personne permet souvent de reconnaître ce dernier : « je me souviens », « tu te souviens ». Il ne faut donc pas écrire « ce souvient ».\n\n« Ces » désigne des éléments que l’on montre ou que l’on vient de mentionner. « Ses » indique un possesseur ou un lien avec une personne : « ses dossiers » signifie les dossiers de cette personne. Les deux sont pluriels ; la bonne graphie dépend de la relation exprimée, pas du nombre. Le passage au singulier éclaire parfois le choix : « ce dossier » ou « son dossier ».\n\n« C’est » combine le pronom « ce » et « est » : « c’est possible ». « S’est » appartient à un temps composé pronominal : « elle s’est trompée ». La présence d’un participe passé après « est » peut guider, mais elle ne suffit pas : « c’est terminé » est aussi correct. Vérifiez qui fait quoi et essayez de changer la personne : « je me suis trompé ». Les homophones exigent une analyse du groupe verbal et du sens.",
+      "examples": [
+        "Ce collègue se présente demain.",
+        "Ces notes sont les siennes : il a retrouvé ses notes.",
+        "C’est ici qu’elle s’est arrêtée."
+      ],
+      "keywords": [
+        "ce",
+        "se",
+        "ces",
+        "ses",
+        "c'est",
+        "s'est",
+        "possessif",
+        "démonstratif"
+      ]
+    },
+    {
+      "id": "homophones-son-on",
+      "title": "Son ou sont ; on ou ont ; leur ou leurs",
+      "category": "Orthographe",
+      "summary": "Reconnaître le verbe, le déterminant et le pronom indirect.",
+      "body": "« Sont » est une forme du verbe « être » et peut devenir « étaient ». « Son » accompagne un nom et marque une relation de possession ou d’appartenance : « son idée ». Devant une voyelle ou un h muet, on emploie « son » même avec un nom féminin : « son amie ». Cette forme ne renseigne donc pas à elle seule sur le genre du nom.\n\n« Ont » est une forme du verbe « avoir » ; le remplacement par « avaient » permet de la repérer. « On » est un pronom sujet : « on vient ». Il commande un verbe au singulier, même lorsqu’il représente plusieurs personnes. Attention à « on n’a » : la liaison à l’oral peut masquer le « n’ » de la négation.\n\n« Leur » placé devant un verbe et signifiant « à eux » ou « à elles » est un pronom invariable : « je leur écris ». Devant un nom, « leur » et « leurs » sont des déterminants possessifs ; ils s’accordent avec ce qui est désigné, non avec le nombre de possesseurs. « Ils ont oublié leurs clés » et « ils ont oublié leur adresse » sont possibles. Si chacun possède un seul objet, le singulier ou le pluriel dépend de la représentation choisie ; reformulez pour lever une ambiguïté importante.",
+      "examples": [
+        "Son amie et son frère sont déjà là.",
+        "On sait qu’ils ont reçu le message.",
+        "Je leur rends leurs exemplaires."
+      ],
+      "keywords": [
+        "son",
+        "sont",
+        "on",
+        "ont",
+        "leur",
+        "leurs",
+        "possessif"
+      ]
+    },
+    {
+      "id": "tout-quelque",
+      "title": "Accorder tout et quelque selon leur fonction",
+      "category": "Grammaire",
+      "summary": "Ces mots changent de comportement lorsqu’ils deviennent adverbes.",
+      "body": "« Tout » déterminant s’accorde avec le nom : « tout le dossier », « toutes les pages ». Comme pronom, il varie aussi selon ce qu’il représente : « elles sont toutes venues ». Employé comme adverbe au sens de « complètement », il est normalement invariable : « des collègues tout étonnés ». Il s’accorde toutefois devant un adjectif féminin commençant par une consonne ou un h aspiré : « des pages toutes froissées », « elles sont toutes honteuses ». Devant une voyelle ou un h muet, l’adverbe reste « tout » : « tout heureuses ». Le sens peut distinguer l’adverbe « entièrement » du pronom « toutes sans exception ».\n\n« Quelques » déterminant accompagne un pluriel : « quelques minutes ». « Quelque » adverbe signifie notamment « environ » devant un nombre : « quelque trente minutes », sans « s ». Dans la concession, « quelque » reste invariable devant un adjectif seul : « quelque difficiles que soient ces choix ». S’il détermine un nom, il prend les marques requises : « quelques difficultés que vous rencontriez ».\n\nEnfin, « quel que » s’écrit en deux mots dans « quelles que soient vos raisons » ; « quel » s’accorde avec le sujet du verbe. Pour décider, identifiez la construction complète plutôt que le seul mot suivant.",
+      "examples": [
+        "Elles sont tout étonnées, mais toutes disponibles.",
+        "Nous avons attendu quelque vingt minutes.",
+        "Quelles que soient les circonstances, prévenez-nous."
+      ],
+      "keywords": [
+        "tout",
+        "toute",
+        "tous",
+        "toutes",
+        "quelque",
+        "quel que",
+        "adverbe"
+      ],
+      "references": [
+        "https://vitrinelinguistique.oqlf.gouv.qc.ca/22720/la-grammaire/les-determinants/determinants-indefinis/accord-du-determinant-indefini-ou-de-ladverbe-quelque-dans-quelque-que"
+      ]
+    },
+    {
+      "id": "adjectifs-couleur",
+      "title": "Les accords des couleurs",
+      "category": "Grammaire",
+      "summary": "Distinguer adjectif simple, nom de couleur et nuance composée.",
+      "body": "Un adjectif de couleur simple s’accorde normalement avec le nom : « des écharpes vertes ». Lorsqu’un nom désigne une couleur par comparaison avec un objet, il reste généralement invariable : « des sacs orange », « des yeux marron ». Certains mots devenus de véritables adjectifs font exception et s’accordent, notamment « rose », « mauve », « pourpre », « écarlate » et « fauve ».\n\nUne nuance composée de plusieurs mots reste habituellement invariable : « des vestes bleu foncé », « des rideaux vert pâle ». « Foncé » ne qualifie pas ici les vestes, mais précise la nuance de bleu. En revanche, un adjectif dérivé comme « orangé » s’accorde : « des lumières orangées ».\n\nLa coordination de couleurs peut exprimer deux choses différentes. Des tissus qui comportent chacun plusieurs couleurs peuvent être décrits comme « des tissus bleu et blanc » ; si certains tissus sont bleus et d’autres blancs, on écrira plus clairement « des tissus bleus et des tissus blancs ». L’usage connaît des variations dans ces coordinations ; une reformulation évite de faire porter toute la distinction sur un « s ». Le dictionnaire permet de vérifier si le mot est un adjectif lexicalisé ou un nom employé par comparaison.",
+      "examples": [
+        "Des chemises blanches et des cravates orange.",
+        "Des chaussettes rose pâle.",
+        "Des murs beiges et des lampes orangées."
+      ],
+      "keywords": [
+        "couleur",
+        "orange",
+        "marron",
+        "rose",
+        "bleu foncé",
+        "invariable"
+      ],
+      "references": [
+        "https://vitrinelinguistique.oqlf.gouv.qc.ca/index.php?id=21721"
+      ]
+    },
+    {
+      "id": "nombres-lettres",
+      "title": "Écrire les nombres en lettres",
+      "category": "Orthographe",
+      "summary": "Gérer les accords de vingt et de cent et distinguer les deux conventions de traits d’union.",
+      "body": "« Vingt » et « cent » prennent un « s » lorsqu’ils sont multipliés et terminent le nombre : « quatre-vingts », « trois cents ». Ils restent invariables s’ils sont suivis d’un autre nombre : « quatre-vingt-deux », « trois cent cinq ». « Mille » est toujours invariable comme nombre : « deux mille ». « Million » et « milliard » sont des noms et prennent normalement le pluriel : « trois millions ». On écrit ainsi « deux cents millions », mais « deux cent mille ».\n\nDans la graphie traditionnelle, le trait d’union relie les éléments inférieurs à cent, sauf autour de « et » : « vingt et un », « trois cent vingt-deux ». Les rectifications de 1990 permettent de relier tous les éléments d’un nombre composé par des traits d’union : « trois-cent-vingt-deux », « vingt-et-un ». Les accords de « cent » et « vingt » restent à examiner indépendamment du choix des traits d’union.\n\nUn nombre utilisé pour désigner un rang ne suit pas toujours l’accord d’un cardinal exprimant une quantité : « la page quatre-vingt » signifie la quatre-vingtième page. Dans un texte courant, chiffres et lettres répondent aussi à une politique éditoriale : privilégiez les chiffres dans une série de mesures et les lettres pour certains nombres brefs isolés, sans imposer un seuil universel.",
+      "examples": [
+        "Quatre-vingts personnes, puis quatre-vingt-trois personnes.",
+        "Deux cents euros et deux cent mille euros.",
+        "Graphie rectifiée : trois-cent-quarante-et-un."
+      ],
+      "keywords": [
+        "nombre",
+        "vingt",
+        "cent",
+        "mille",
+        "million",
+        "1990",
+        "trait d'union"
+      ]
+    },
+    {
+      "id": "pluriel-composes",
+      "title": "Le pluriel des noms composés",
+      "category": "Orthographe",
+      "summary": "Examiner la structure du composé et vérifier les graphies rectifiées admises.",
+      "body": "Le pluriel d’un nom composé ne se déduit pas du seul trait d’union. Dans les formations traditionnelles, les noms et les adjectifs peuvent varier, tandis que les verbes, adverbes et prépositions restent généralement invariables. On écrit « des coffres-forts » et « des sourds-muets », mais « des abat-jour ». Lorsqu’un nom complète un autre nom, le sens du complément intervient : « des arcs-en-ciel ». Certaines graphies sont lexicalisées ; le dictionnaire reste décisif.\n\nLes rectifications de 1990 simplifient notamment les composés de type verbe + nom et préposition + nom. Le second élément porte la marque du pluriel lorsque le composé est au pluriel, sans chercher à reconstituer une phrase : « un compte-goutte, des compte-gouttes ». Les graphies traditionnelles continuent d’être admises. Il faut donc connaître la politique orthographique du document avant de remplacer une variante.\n\nLes mots soudés suivent le plus souvent le pluriel des mots simples, sous réserve d’exceptions. Les composés avec « garde » demandent une vigilance particulière, car cet élément peut être nom ou verbe selon le sens. Évitez une règle globale qui ajouterait un « s » à chaque morceau : elle produirait des erreurs sur les prépositions et les formes verbales. En cas de doute, consultez l’entrée complète du composé plutôt que ses composants séparés.",
+      "examples": [
+        "Un coffre-fort, des coffres-forts.",
+        "Un arc-en-ciel, des arcs-en-ciel.",
+        "Graphie rectifiée : un compte-goutte, des compte-gouttes."
+      ],
+      "keywords": [
+        "pluriel",
+        "composé",
+        "trait d'union",
+        "1990",
+        "coffre-fort"
+      ]
+    },
+    {
+      "id": "rectifications-1990",
+      "title": "Comprendre les rectifications de 1990",
+      "category": "Orthographe",
+      "summary": "Deux graphies peuvent être admises ; une préférence éditoriale ne crée pas une faute.",
+      "body": "Les rectifications de 1990 proposent des régularisations dans plusieurs familles de mots. Elles concernent notamment les traits d’union des nombres, certains pluriels de composés, des accents et quelques graphies lexicales. Elles ne rendent pas fautives les graphies traditionnelles admises. Un correcteur doit distinguer une erreur réelle d’une préférence pour la graphie rectifiée.\n\nParmi les principes utiles, les nombres composés peuvent être entièrement reliés par des traits d’union. L’accent circonflexe disparaît souvent sur « i » et « u », mais il demeure dans plusieurs cas, notamment certaines formes verbales et les distinctions « dû », « mûr », « sûr » lorsqu’elles s’appliquent. Il est donc incorrect de supprimer tous les circonflexes. Le participe « laissé » suivi d’un infinitif est rendu invariable, comme « fait » dans la même construction.\n\nCertaines modifications sont propres à des mots ou à des séries : « oignon » et « ognon » sont admis, comme « événement » et « évènement ». Une option « orthographe rectifiée » doit s’appuyer sur un lexique de variantes plutôt que sur des remplacements de caractères. Dans une publication, choisissez une convention cohérente, mais respectez les citations, les noms propres et les graphies officielles. Signaler une variante peut être utile ; la présenter comme une faute absolue serait trompeur.",
+      "examples": [
+        "Traditionnel : vingt et un ; rectifié : vingt-et-un.",
+        "Les graphies coût et cout sont admises.",
+        "L’accent de « qu’il fût » ne disparaît pas."
+      ],
+      "keywords": [
+        "1990",
+        "réforme",
+        "rectifications",
+        "orthographe",
+        "ognon",
+        "évènement",
+        "circonflexe"
+      ]
+    },
+    {
+      "id": "apres-que",
+      "title": "Après que, avant que et le choix du mode",
+      "category": "Grammaire",
+      "summary": "L’indicatif suit après que ; le subjonctif suit avant que dans l’usage soigné.",
+      "body": "Dans l’usage soigné, « après que » se construit avec l’indicatif : le fait est présenté comme réalisé ou comme repère temporel. On écrit « après qu’elle a répondu », « après qu’elle eut répondu » dans un récit au passé, ou « après qu’elle aura répondu » pour un événement futur. Le subjonctif est fréquent dans l’usage contemporain, mais il ne correspond pas à la construction traditionnellement recommandée pour cette locution.\n\n« Avant que » appelle le subjonctif : l’événement n’est pas encore accompli au moment considéré. Il peut être suivi d’un « ne » explétif, sans valeur négative : « avant qu’elle ne parte ». Ce « ne » est facultatif et ne doit pas être complété automatiquement par « pas ». Pour une véritable négation, le sens de la phrase doit la justifier.\n\nLorsque les deux actions ont le même sujet, « après avoir » ou « avant de » suivi de l’infinitif allège souvent la phrase : « après avoir vérifié les chiffres, elle signe ». Assurez-vous alors que le sujet implicite de l’infinitif correspond au sujet principal. Enfin, ne confondez pas « eut » de l’indicatif passé antérieur avec « eût » du subjonctif : l’accent change ici la forme verbale.",
+      "examples": [
+        "Nous partirons après que vous aurez confirmé.",
+        "Prévenez-nous avant qu’elle parte.",
+        "Après avoir relu le contrat, Nora l’a signé."
+      ],
+      "keywords": [
+        "après que",
+        "avant que",
+        "indicatif",
+        "subjonctif",
+        "ne explétif",
+        "eut",
+        "eût"
+      ],
+      "references": [
+        "https://www.academie-francaise.fr/apres-que"
+      ]
+    },
+    {
+      "id": "si-conditionnel",
+      "title": "Si, imparfait et conditionnel",
+      "category": "Grammaire",
+      "summary": "Le conditionnel appartient à la conséquence d’une hypothèse, avec des exceptions de construction.",
+      "body": "Dans une hypothèse introduite par « si », on emploie habituellement le présent pour une condition ouverte, l’imparfait pour une situation envisagée et le plus-que-parfait pour une condition passée non réalisée. La proposition principale porte le temps qui convient : « si elle vient, nous discuterons » ; « si elle venait, nous discuterions » ; « si elle était venue, nous aurions discuté ». On n’écrit donc pas « si elle viendrait » pour exprimer cette condition.\n\nLa formule scolaire « jamais de conditionnel après si » est cependant trop large. « Si » peut introduire une interrogation indirecte : « je voudrais savoir si elle accepterait cette proposition ». Il n’exprime alors pas la condition précédente. La succession des mots doit être interprétée dans la phrase entière.\n\nPour distinguer le futur en « -rai » du conditionnel en « -rais » à la première personne, changez de personne : « nous viendrons » ou « nous viendrions ». Une demande polie peut légitimement prendre le conditionnel : « je souhaiterais un renseignement ». Dans un récit au passé, le conditionnel peut aussi exprimer un futur vu depuis ce passé : « elle annonça qu’elle reviendrait ». Il ne faut pas le corriger mécaniquement en futur dès que l’action se situe après une autre.",
+      "examples": [
+        "Si j’avais le temps, je relirais ce chapitre.",
+        "Je me demande si vous pourriez venir.",
+        "Elle savait qu’elle réussirait."
+      ],
+      "keywords": [
+        "si",
+        "conditionnel",
+        "futur",
+        "imparfait",
+        "rai",
+        "rais",
+        "hypothèse"
+      ]
+    },
+    {
+      "id": "imperatif",
+      "title": "L’impératif et les pronoms compléments",
+      "category": "Grammaire",
+      "summary": "Vérifier le s final et les traits d’union selon la place des pronoms.",
+      "body": "L’impératif se construit sans sujet exprimé : « regarde », « regardons », « regardez ». À la deuxième personne du singulier, les verbes en « -er » et certains verbes comme « ouvrir » ne prennent généralement pas de « s » : « ouvre ». « Aller » donne « va ». Les autres verbes conservent souvent un « s » : « prends », « finis ». Il faut identifier la forme propre au verbe.\n\nDevant les pronoms « en » et « y » directement rattachés au verbe, un « s » de liaison apparaît dans des formes comme « vas-y » et « parles-en ». Il ne s’ajoute pas si « en » ou « y » dépend de l’infinitif suivant : « va en chercher ». L’oreille aide ici, mais seule l’analyse de la construction explique l’écriture.\n\nÀ l’impératif affirmatif, les pronoms compléments suivent le verbe et se relient par des traits d’union : « donne-le-moi », « dites-le-lui ». Dans la négation, ils se placent avant le verbe : « ne me le donne pas ». « Moi » et « toi » deviennent notamment « m’ » et « t’ » devant « en » : « donne-m’en ». Pour éviter une correction hasardeuse, distinguez les pronoms du verbe conjugué de ceux d’un éventuel infinitif et conservez l’ordre des compléments.",
+      "examples": [
+        "Regarde ce plan, puis parles-en à Léa.",
+        "Va en chercher deux.",
+        "Envoyez-le-nous ; ne nous l’envoyez pas deux fois."
+      ],
+      "keywords": [
+        "impératif",
+        "vas-y",
+        "s",
+        "trait d'union",
+        "pronoms",
+        "donne-m'en"
+      ]
+    },
+    {
+      "id": "negation",
+      "title": "Construire une négation claire",
+      "category": "Grammaire",
+      "summary": "Distinguer négation complète, restriction et ne explétif.",
+      "body": "Dans l’écrit courant soigné, la négation comporte généralement « ne » et un second élément : « pas », « plus », « jamais », « rien » ou « personne ». À l’oral familier, « ne » disparaît souvent ; une transcription de dialogue peut conserver cette particularité. Dans une note professionnelle, « nous n’avons pas reçu le document » est la construction attendue. Avec un infinitif, on écrit habituellement « ne pas oublier ».\n\n« Ne… que » exprime une restriction : « nous ne recevons que sur rendez-vous » signifie « seulement sur rendez-vous ». Ajouter « pas » change le sens : « nous ne recevons pas que sur rendez-vous » indique que d’autres modalités existent. Il ne faut donc pas compléter toutes les occurrences de « ne » par une négation.\n\nLe « ne » explétif apparaît dans certaines constructions de crainte, d’antériorité ou de comparaison et n’annule pas le fait : « je crains qu’elle ne parte ». Son emploi dépend du registre et de la construction. « Sans que » n’appelle pas normalement ce « ne ». Enfin, la portée de la négation doit être claire : « tous n’ont pas répondu » n’équivaut pas nécessairement à « personne n’a répondu ». Quand une décision dépend de cette nuance, indiquez directement combien de personnes ont répondu ou écrivez « certains n’ont pas répondu ».",
+      "examples": [
+        "Veuillez ne pas fermer cette fenêtre.",
+        "Il ne reste que deux places.",
+        "Certains dossiers n’ont pas été traités."
+      ],
+      "keywords": [
+        "négation",
+        "ne",
+        "pas",
+        "restriction",
+        "ne que",
+        "explétif",
+        "personne"
+      ]
+    },
+    {
+      "id": "relatifs-dont",
+      "title": "Qui, que, dont et les prépositions",
+      "category": "Grammaire",
+      "summary": "Choisir le relatif d’après sa fonction dans la proposition qu’il introduit.",
+      "body": "Le pronom relatif reprend un antécédent et occupe une fonction dans sa proposition. « Qui » est souvent sujet : « la personne qui répond ». « Que » peut être complément direct : « la réponse que j’attends ». Pour choisir, reconstruisez une phrase simple : « j’attends la réponse ». La fonction du nom dans la proposition principale ne décide pas de celle du relatif.\n\n« Dont » remplace un complément introduit par « de » : « le sujet dont nous parlons », puisque nous parlons de ce sujet. Il peut aussi compléter un nom : « la personne dont le dossier manque ». Évitez de répéter le lien avec un possessif : on écrit « la personne dont le dossier », et non « dont son dossier ». De même, « c’est de ce sujet dont je parle » double inutilement la relation ; choisissez « c’est ce sujet dont je parle » ou « c’est de ce sujet que je parle ».\n\nAprès d’autres prépositions, utilisez la construction qui convient : « la personne à qui j’écris », « le dossier auquel je réponds », « la table sur laquelle il est posé ». « Où » peut reprendre un lieu ou un moment. Vérifiez enfin que l’antécédent est identifiable : une relative placée trop loin de son nom peut créer une ambiguïté que l’accord seul ne résout pas.",
+      "examples": [
+        "Voici le chapitre dont je t’ai parlé.",
+        "La collègue à qui nous avons écrit a répondu.",
+        "Le jour où tu viendras, nous terminerons le dossier."
+      ],
+      "keywords": [
+        "qui",
+        "que",
+        "dont",
+        "où",
+        "auquel",
+        "relatif",
+        "antécédent"
+      ]
+    },
+    {
+      "id": "construction-verbes",
+      "title": "Respecter la construction des verbes",
+      "category": "Vocabulaire",
+      "summary": "Une préposition ne se transporte pas automatiquement d’un synonyme à l’autre.",
+      "body": "Deux verbes proches par le sens peuvent se construire différemment. On « se souvient de quelque chose », mais on « se rappelle quelque chose ». On « remédie à un problème », mais on « pallie un problème » dans l’usage soigné traditionnel. La préposition appartient à la construction du verbe ; elle ne se déduit pas du sens général de l’action. La consultation du dictionnaire doit donc porter sur le verbe et sur ses exemples.\n\nLes coordinations demandent une attention particulière. « Il s’intéresse et soutient le projet » met en commun un complément qui ne convient pas aux deux verbes : on s’intéresse au projet, mais on soutient le projet. Une reformulation explicite, « il s’intéresse au projet et le soutient », rend les relations plus visibles. Lorsque les prépositions diffèrent, conservez-les : « elle entre dans la salle et sort du bâtiment ».\n\nUn changement de construction peut aussi modifier le sens : « servir quelqu’un », « servir à quelque chose » et « se servir de quelque chose » ne sont pas interchangeables. Avant de corriger une préposition, vérifiez les emplois admis, le registre et la variété de français. Certaines tournures discutées sont attestées dans l’usage contemporain ; un guide doit expliquer la préférence retenue au lieu de les remplacer sans contexte.",
+      "examples": [
+        "Elle se rappelle cette réunion et se souvient de son intervention.",
+        "Nous devons pallier ce manque.",
+        "Il s’intéresse au programme et y participe."
+      ],
+      "keywords": [
+        "préposition",
+        "pallier",
+        "remédier",
+        "se rappeler",
+        "se souvenir",
+        "syntaxe"
+      ]
+    },
+    {
+      "id": "espaces-insecables",
+      "aliases": [
+        "typography.spacing",
+        "espaces",
+        "ponctuation-espaces",
+        "typographie-espaces"
+      ],
+      "title": "Espaces et signes de ponctuation",
+      "category": "Typographie",
+      "summary": "Choisir une convention française cohérente et empêcher les coupures indésirables.",
+      "body": "La virgule et le point se collent au mot qui précède et sont normalement suivis d’une espace. Les parenthèses n’ont pas d’espace à l’intérieur : « un résultat (provisoire) ». Les points de suspension forment un seul signe « … » ou une suite de trois points ; ils ne prennent pas d’espace avant eux et ne sont pas suivis d’un point supplémentaire.\n\nDans l’usage éditorial courant en France, on place une espace insécable avant les deux-points et une espace fine insécable avant le point-virgule, le point d’interrogation et le point d’exclamation. Les guillemets français sont séparés de leur contenu par des espaces insécables, parfois fines selon la composition. Les usages francophones varient : l’OQLF recommande notamment l’absence d’espace ordinaire avant « ; », « ? » et « ! » lorsqu’une espace fine n’est pas disponible. Une correction doit respecter la convention du document.\n\nL’espace insécable U+00A0 et l’espace fine insécable U+202F empêchent un retour à la ligne entre les éléments liés. Elles sont utiles aussi entre un nombre et son unité. Ne remplacez pas les espaces dans les adresses web, le code, les chemins de fichiers ou les identifiants techniques : ces contextes suivent d’autres règles.",
+      "examples": [
+        "France : « Bonjour ! »",
+        "Le relevé indique : 25 km.",
+        "Une remarque (utile), puis la suite."
+      ],
+      "keywords": [
+        "espace",
+        "insécable",
+        "fine",
+        "ponctuation",
+        "Unicode",
+        "U+00A0",
+        "U+202F"
+      ],
+      "references": [
+        "https://vitrinelinguistique.oqlf.gouv.qc.ca/index.php?id=22039"
+      ]
+    },
+    {
+      "id": "virgule",
+      "title": "La virgule et la structure de la phrase",
+      "category": "Ponctuation",
+      "summary": "La virgule organise les groupes ; elle ne reproduit pas toutes les pauses de la voix.",
+      "body": "La virgule sépare les éléments d’une énumération, détache une incise ou met en relief un groupe déplacé. Elle ne sépare généralement pas le sujet de son verbe ni le verbe de son complément direct. Une phrase longue n’autorise donc pas à écrire « la liste de toutes les personnes présentes, sera transmise ». Si une incise intervient, les deux virgules encadrent cette incise : « la liste, déjà vérifiée, sera transmise ».\n\nDans une relative, la ponctuation peut changer le sens. « Les dossiers qui sont complets seront examinés » sélectionne les dossiers complets. « Les dossiers, qui sont complets, seront examinés » présente tous les dossiers comme complets et ajoute une information. Une virgule ne doit pas être ajoutée uniquement pour faire respirer une phrase si elle modifie cette distinction.\n\nDevant « et », la virgule n’est pas systématique. Elle peut clarifier une coordination complexe ou séparer des propositions dont les sujets diffèrent ; dans une petite énumération, on l’omet habituellement. Le complément placé en tête de phrase peut être détaché pour rendre la structure lisible, sans appliquer une obligation absolue aux groupes très brefs. Pour réviser, cherchez d’abord les propositions et les groupes syntaxiques, puis vérifiez si la ponctuation rend leurs liens compréhensibles.",
+      "examples": [
+        "Le rapport, que tu as relu, partira demain.",
+        "Lundi, nous examinerons les trois propositions.",
+        "La liste des participants sera publiée."
+      ],
+      "keywords": [
+        "virgule",
+        "incise",
+        "relative",
+        "énumération",
+        "sujet",
+        "ponctuation"
+      ]
+    },
+    {
+      "id": "deux-points-point-virgule",
+      "title": "Deux-points, point-virgule et énumérations",
+      "category": "Ponctuation",
+      "summary": "Expliciter un lien logique et donner une structure parallèle aux listes.",
+      "body": "Les deux-points annoncent une explication, une conséquence, une citation ou une énumération. Ils sont utiles lorsque la relation entre deux segments est nette : « le résultat est confirmé : les trois mesures concordent ». Évitez de les employer à la place de toute articulation logique ; ils ne précisent pas à eux seuls si la seconde proposition est une cause ou une conséquence.\n\nLe point-virgule relie des propositions autonomes proches par le sens ou sépare les éléments complexes d’une énumération. Il permet de conserver une unité plus forte qu’un point sans accumuler des virgules. Dans une liste contenant déjà des virgules internes, il rend les frontières plus visibles.\n\nUne énumération doit prolonger correctement son introduction. Si chaque élément commence par un infinitif, gardez cette structure d’un bout à l’autre. Si les éléments sont des phrases autonomes, utilisez des majuscules et des points. S’il s’agit de fragments qui poursuivent la phrase d’introduction, une ponctuation plus légère et cohérente convient. Il n’existe pas une seule présentation valable pour toutes les listes : choisissez celle qui rend le statut des éléments explicite. Évitez enfin qu’un intitulé annonce « trois mesures » alors que la liste en comporte quatre ; la cohérence numérique fait partie de la révision.",
+      "examples": [
+        "Deux étapes restent à accomplir : vérifier les chiffres et signer le rapport.",
+        "Léa contrôle les montants ; Sami vérifie les dates.",
+        "Prévoir du papier, blanc et recyclé ; des enveloppes ; des étiquettes."
+      ],
+      "keywords": [
+        "deux-points",
+        "point-virgule",
+        "liste",
+        "énumération",
+        "parallélisme"
+      ]
+    },
+    {
+      "id": "guillemets-citations",
+      "title": "Guillemets, citations et paroles rapportées",
+      "category": "Typographie",
+      "summary": "Distinguer citation exacte, reformulation et emploi d’un mot comme mot.",
+      "body": "Les guillemets signalent notamment une citation exacte ou une expression présentée comme telle. En français, on emploie généralement les guillemets « français » au premier niveau, puis d’autres signes, souvent les guillemets “anglais”, pour une citation à l’intérieur. La convention précise dépend de la publication ; l’essentiel est de rendre les niveaux lisibles et de les appliquer régulièrement.\n\nUne citation respecte les mots de la source. Les suppressions peuvent être indiquées par « […] » et les ajouts explicatifs par des crochets. Une reformulation doit être présentée comme une paraphrase, sans guillemets qui laisseraient croire à une reproduction exacte. Mentionnez la source et, lorsque cela importe, la page, la date ou le lien. Les guillemets ne remplacent pas l’attribution.\n\nLa ponctuation finale dépend de ce qui appartient à la citation et de son insertion dans la phrase. Une phrase complète citée après une introduction conserve sa ponctuation propre. Un bref fragment intégré à une phrase reçoit la ponctuation de cette phrase à l’extérieur. Évitez les doublons inutiles et vérifiez les points d’interrogation ou d’exclamation, qui peuvent appartenir soit aux paroles citées, soit à la phrase qui les commente. Les guillemets d’ironie doivent rester mesurés : ils peuvent rendre le ton ambigu ou inutilement dépréciatif.",
+      "examples": [
+        "Elle a répondu : « Je serai là demain. »",
+        "Le rapport décrit un résultat « encourageant ».",
+        "Le mot « accord » possède plusieurs sens."
+      ],
+      "keywords": [
+        "guillemets",
+        "citation",
+        "paraphrase",
+        "crochets",
+        "attribution"
+      ]
+    },
+    {
+      "id": "apostrophe-traits-union",
+      "aliases": [
+        "typography.apostrophe",
+        "apostrophe"
+      ],
+      "title": "Apostrophes, traits d’union et tirets",
+      "category": "Typographie",
+      "summary": "Trois signes aux fonctions distinctes, à préserver dans les contextes techniques.",
+      "body": "L’apostrophe marque l’élision : « l’atelier », « qu’elle », « aujourd’hui ». Elle ne prend pas d’espace avant ou après. L’apostrophe typographique « ’ » convient au texte composé ; l’apostrophe droite « ' » reste nécessaire dans certains formats informatiques. Un remplacement automatique doit donc exclure le code et les identifiants où le caractère exact est significatif.\n\nLe trait d’union relie des éléments à l’intérieur d’un mot ou d’une construction : « porte-monnaie », « dites-le », « vient-elle ». Dans l’inversion avec un « t » euphonique, on écrit « a-t-elle » avec deux traits d’union. On n’ajoute pas ce « t » si le verbe se termine déjà par « t » ou « d » : « vient-elle », « prend-il ».\n\nLes tirets plus longs servent notamment à encadrer une incise ou à introduire des répliques, selon la convention éditoriale. Ils ne remplacent pas les traits d’union des mots composés. Le signe moins « − » appartient encore à une autre fonction, mathématique. Avant d’uniformiser un document, identifiez ces rôles : une substitution globale des petits traits par des tirets longs casserait les mots composés, les nombres négatifs et parfois les adresses. La cohérence typographique vient après l’identification du sens.",
+      "examples": [
+        "L’équipe l’a-t-elle reçu ?",
+        "Prend-il le train aujourd’hui ?",
+        "Le résultat — encore provisoire — sera confirmé."
+      ],
+      "keywords": [
+        "apostrophe",
+        "élision",
+        "trait d'union",
+        "tiret",
+        "a-t-elle",
+        "Unicode"
+      ]
+    },
+    {
+      "id": "majuscules-accents",
+      "title": "Majuscules, capitales et accents",
+      "category": "Orthographe",
+      "summary": "Les accents ont leur place sur les capitales ; la fonction du mot commande la majuscule.",
+      "body": "En français, les capitales conservent normalement accents, tréma et cédille : « ÉTÉ », « À PROPOS », « ÇA ». Ces signes font partie de l’orthographe et peuvent distinguer des mots. L’absence d’accent sur une ancienne machine ne justifie pas sa suppression dans un document numérique. La majuscule initiale marque notamment le début d’une phrase et les noms propres ; les capitales peuvent être un choix graphique pour un titre entier.\n\nLes jours et les mois s’écrivent habituellement avec une minuscule : « lundi 12 octobre ». Les noms de langues et les adjectifs de nationalité prennent aussi une minuscule : « parler français », « une autrice belge ». Le nom désignant une personne par son appartenance nationale prend une majuscule : « une Belge ». Ne transposez pas automatiquement la capitalisation de l’anglais.\n\nLes noms d’organismes, de fonctions et les titres d’œuvres suivent des conventions plus fines. Dans le corps d’un texte, « la directrice » ou « le ministre » n’exigent pas une majuscule de prestige. En revanche, un nom officiel doit être vérifié dans la dénomination de l’institution. Pour les titres, retenez une convention éditoriale explicite et appliquez-la régulièrement ; une capitalisation décorative de chaque nom et adjectif n’est pas la norme générale du français.",
+      "examples": [
+        "À partir de lundi, les horaires changent.",
+        "Une Française apprend le portugais.",
+        "La directrice du musée présentera l’exposition."
+      ],
+      "keywords": [
+        "majuscule",
+        "capitale",
+        "accent",
+        "É",
+        "À",
+        "nationalité",
+        "mois"
+      ]
+    },
+    {
+      "id": "nombres-unites",
+      "title": "Nombres, unités et pourcentages",
+      "category": "Typographie",
+      "summary": "Séparer la valeur de son unité et préserver la lisibilité des mesures.",
+      "body": "En français courant, la virgule sert de séparateur décimal : « 3,5 ». Dans les tableaux, gardez le même nombre de décimales lorsqu’il traduit une précision comparable. Les chiffres peuvent être regroupés par trois au moyen d’espaces insécables : « 12 500 ». Les années, codes postaux, numéros d’identification et autres références ne se groupent pas automatiquement comme des quantités.\n\nUne espace insécable sépare normalement le nombre du symbole d’unité : « 25 km », « 18 °C », « 30 % ». Les symboles d’unités ne prennent ni marque du pluriel ni point final propre : « 5 kg », et non « 5 kgs ». Leur casse est significative : « m » et « M » ne sont pas interchangeables dans les préfixes et les unités. Les symboles d’angle tels que « ° » sans C suivent des conventions particulières, par exemple « 45° ».\n\nDans une plage de valeurs, indiquez clairement l’unité et les bornes. « De 5 à 8 km » est généralement compréhensible ; pour des valeurs complexes, répétez l’unité si nécessaire. Évitez de mélanger « entre » et « à » : écrivez « entre 5 et 8 ». Dans le code et les formats d’échange, le point décimal peut être obligatoire ; la présentation destinée au lecteur doit être distinguée de la donnée technique.",
+      "examples": [
+        "La masse est de 2,5 kg.",
+        "Le taux est passé de 8 % à 10 %.",
+        "La température atteint 20 °C."
+      ],
+      "keywords": [
+        "unité",
+        "mesure",
+        "pourcentage",
+        "décimale",
+        "insécable",
+        "SI",
+        "symbole"
+      ]
+    },
+    {
+      "id": "abreviations-sigles",
+      "title": "Abréviations, sigles et acronymes",
+      "category": "Typographie",
+      "summary": "Développer les formes peu connues et ne pas ajouter de points inutiles.",
+      "body": "Une abréviation raccourcit un mot ; un sigle rassemble des initiales ; un acronyme est une formation qui se prononce comme un mot. Ces catégories n’obéissent pas toutes aux mêmes usages. Les symboles d’unités, comme « kg », ne sont pas des abréviations ordinaires et ne prennent pas de point. Une abréviation par retranchement prend généralement un point : « p. » pour « page ». Une forme qui conserve la dernière lettre du mot peut s’en passer, comme « Mme ».\n\nLes sigles s’écrivent souvent sans points intermédiaires : « SNCF », « ONU ». Lorsqu’un sigle est peu connu du public visé, donnez son développement à la première occurrence, puis la forme courte entre parenthèses. Un texte contenant de nombreuses institutions gagne parfois à disposer d’un petit lexique plutôt que de forcer le lecteur à mémoriser toutes les initiales.\n\nÉvitez les pluriels artificiels et vérifiez l’usage du sigle lexicalisé : certains acronymes devenus des noms communs suivent l’orthographe ordinaire. Ne doublez pas le point final si une abréviation termine la phrase. Dans les titres et les tableaux, assurez-vous que le gain de place ne crée pas d’ambiguïté : « réf. » peut désigner une référence, mais la forme longue reste préférable si l’enjeu du document exige une lecture immédiate.",
+      "examples": [
+        "Organisation mondiale de la santé (OMS).",
+        "Voir p. 18.",
+        "Mme Martin présentera le bilan."
+      ],
+      "keywords": [
+        "abréviation",
+        "sigle",
+        "acronyme",
+        "Mme",
+        "point",
+        "initiales"
+      ]
+    },
+    {
+      "id": "repetitions",
+      "aliases": [
+        "style.repetition",
+        "style-repetitions"
+      ],
+      "title": "Réviser les répétitions sans perdre la précision",
+      "category": "Style",
+      "summary": "Une répétition peut être utile ; le remplacement par un synonyme doit respecter le sens.",
+      "body": "La répétition devient gênante lorsqu’elle alourdit un passage sans apporter de repère. Elle peut aussi servir la cohérence : répéter le nom exact d’un dispositif, d’une personne ou d’un concept évite parfois une confusion. Un signalement statistique est donc une invitation à relire, pas une preuve de maladresse. Les mots grammaticaux fréquents ne se traitent pas comme les noms ou les verbes porteurs d’information.\n\nPour alléger un passage, plusieurs moyens existent : supprimer un élément redondant, regrouper deux phrases, employer un pronom dont l’antécédent est clair ou varier la construction. Le synonyme arrive après ces opérations. Deux mots présentés comme proches dans un dictionnaire peuvent différer par leur registre, leur intensité ou leurs compléments : « demander », « exiger » et « solliciter » ne donnent pas le même ton.\n\nDans un texte technique ou contractuel, gardez le même terme pour la même notion tant qu’aucune définition ne justifie un changement. Dans un récit, une reprise volontaire peut créer un rythme ou une insistance. Relisez enfin les pronoms : une variation qui transforme « le dossier », « la demande » et « le document » en trois désignations du même objet peut obliger le lecteur à vérifier s’il existe en réalité trois objets distincts.",
+      "examples": [
+        "L’équipe a vérifié le rapport, puis l’a transmis.",
+        "Le capteur mesure la température. Ce capteur doit être étalonné.",
+        "Une répétition volontaire : attendre le train, attendre la réponse, attendre encore."
+      ],
+      "keywords": [
+        "répétition",
+        "synonyme",
+        "reprise",
+        "pronom",
+        "cohérence",
+        "lexique"
+      ]
+    },
+    {
+      "id": "phrases-longues",
+      "aliases": [
+        "style.long-sentence",
+        "style-clarte"
+      ],
+      "title": "Rendre une phrase longue plus lisible",
+      "category": "Style",
+      "summary": "Réduire les enchâssements et rendre les liens logiques explicites.",
+      "body": "La longueur d’une phrase ne mesure pas à elle seule sa difficulté. Une longue énumération peut être facile à suivre ; une phrase brève peut rester obscure si ses référents sont inconnus. La difficulté augmente surtout lorsque le sujet et le verbe sont très éloignés, que plusieurs relatives s’emboîtent ou que des informations accessoires interrompent la relation principale.\n\nCommencez par dégager le message central : qui fait quoi, dans quelles conditions ? Placez les précisions indispensables près du mot qu’elles complètent. Une parenthèse longue peut devenir une phrase distincte ; une suite de conditions peut prendre la forme d’une liste. Lorsque vous coupez, conservez le lien logique : « donc », « pourtant », « parce que » et « en revanche » ne sont pas interchangeables. Un simple point peut masquer une relation qui mérite d’être exprimée.\n\nVérifiez aussi les sujets implicites. Après une coupure, un pronom comme « il » ou « cela » peut perdre son antécédent. Les seuils de longueur utilisés par un outil sont des repères de révision, pas des limites grammaticales. L’objectif est de réduire l’effort nécessaire pour reconstruire les relations, tout en préservant les réserves, les conditions et les nuances du texte initial. Une phrase juridiquement ou scientifiquement précise peut rester longue si sa structure est nettement balisée.",
+      "examples": [
+        "Avant : Le service, après vérification des données et consultation de l’équipe, publiera le bilan.",
+        "Après : Le service vérifiera les données et consultera l’équipe. Il publiera ensuite le bilan.",
+        "Conserver une condition essentielle : Le paiement sera effectué si le dossier est complet."
+      ],
+      "keywords": [
+        "phrase longue",
+        "clarté",
+        "lisibilité",
+        "syntaxe",
+        "enchâssement",
+        "style"
+      ]
+    },
+    {
+      "id": "voix-passive",
+      "title": "Choisir entre voix active et voix passive",
+      "category": "Style",
+      "summary": "Mettre en tête l’information utile et préciser le responsable lorsque c’est nécessaire.",
+      "body": "La voix active présente généralement le sujet comme l’auteur de l’action : « le service transmet la réponse ». La voix passive place au premier plan ce qui subit l’action : « la réponse est transmise par le service ». Les deux constructions sont correctes. Le passif est utile lorsque l’objet traité est le thème du passage, lorsque l’auteur est inconnu ou lorsque son identité n’apporte rien.\n\nIl peut toutefois masquer une responsabilité importante : « une erreur a été commise » laisse l’auteur indéterminé. Dans une procédure, une décision ou une consigne, nommer le service chargé de l’action rend souvent le texte plus utile. La transformation doit conserver le temps et le sens : « a été validé » ne correspond pas à « valide » au présent.\n\nNe confondez pas systématiquement « être + participe » et voix passive. « Elle est arrivée » est un temps composé d’un verbe intransitif ; « la porte est fermée » peut décrire un état plutôt qu’une action en cours. Pour choisir, demandez-vous quelle information le lecteur connaît déjà et quelle information vous voulez lui apporter. Varier les voix peut soutenir la progression du texte, à condition de ne pas multiplier les changements de thème ni de supprimer un agent indispensable à la compréhension.",
+      "examples": [
+        "Le service comptable remboursera les frais.",
+        "Les frais seront remboursés à la fin du mois.",
+        "Le dossier a été validé par la commission."
+      ],
+      "keywords": [
+        "passif",
+        "actif",
+        "agent",
+        "responsabilité",
+        "style",
+        "être"
+      ]
+    },
+    {
+      "id": "nominalisations",
+      "title": "Alléger les nominalisations",
+      "category": "Style",
+      "summary": "Un verbe rend souvent l’action et son auteur plus visibles qu’une chaîne de noms.",
+      "body": "Une nominalisation transforme une action ou une propriété en nom : « vérifier » devient « vérification », « décider » devient « décision ». Elle est utile pour désigner une opération déjà connue, construire un titre ou parler d’une notion. Elle peut alourdir un passage lorsqu’elle s’accumule dans une chaîne de compléments : « la réalisation de la vérification de la conformité du dossier ».\n\nCherchez le verbe qui porte l’action et l’acteur capable de l’accomplir. « Le service vérifiera la conformité du dossier » est plus direct et précise la responsabilité. Les verbes supports comme « procéder à », « effectuer » ou « réaliser » ne sont pas toujours inutiles, mais ils peuvent parfois disparaître sans perte : « effectuer une analyse » devient « analyser ».\n\nLa réécriture doit conserver les distinctions utiles. « Décider » ne remplace pas toujours « prendre une décision » lorsque le nom renvoie à un acte formel défini ailleurs. Un terme technique nominalisé peut être indispensable. Vérifiez également les modalités : « la possibilité de transmettre » ne devient pas « transmettra » sans modifier le degré d’engagement. Le meilleur allègement retire les détours, tout en gardant le sens, le temps, l’agent et les conditions. Ne remplacez donc pas automatiquement chaque mot en « -tion » par un verbe.",
+      "examples": [
+        "Allégé : L’équipe évaluera les résultats.",
+        "Plus lourd : L’équipe procédera à une évaluation des résultats.",
+        "Nuance à conserver : Le service peut demander une vérification."
+      ],
+      "keywords": [
+        "nominalisation",
+        "verbe",
+        "style administratif",
+        "procéder",
+        "effectuer",
+        "clarté"
+      ]
+    },
+    {
+      "id": "pleonasmes",
+      "title": "Repérer les pléonasmes et les redondances",
+      "category": "Style",
+      "summary": "Supprimer ce qui répète le sens, tout en respectant les effets d’insistance.",
+      "body": "Un pléonasme associe des éléments dont le sens se recouvre. Dans « prévoir à l’avance », l’idée d’anticipation est déjà présente dans le verbe. Dans un texte informatif, une formulation plus courte, « prévoir », suffit souvent. D’autres répétitions, comme « collaborer ensemble », méritent la même vérification.\n\nLe recouvrement n’est pourtant pas toujours total ni fautif. « Monter en haut » peut préciser une destination dans un contexte où « monter » a plusieurs sens ; « je l’ai vu de mes propres yeux » produit une insistance voulue. Certaines expressions se sont installées dans l’usage. Le niveau de langue et l’intention comptent donc davantage qu’une liste de mots interdits.\n\nPour réviser, demandez-vous si l’un des éléments ajoute une information vérifiable. « Réserver à l’avance » peut distinguer un moment de réservation de l’arrivée, tandis que « anticiper à l’avance » reste souvent inutilement répétitif. Contrôlez aussi les redondances à distance : deux phrases successives peuvent annoncer la même action avec des mots différents. La suppression est préférable au remplacement par un synonyme qui ne retire pas le doublon. Gardez les répétitions nécessaires à une définition, à une opposition ou à une progression argumentative, et motivez les autres comme des suggestions de style plutôt que comme des erreurs grammaticales certaines.",
+      "examples": [
+        "Plus concis : Nous devons anticiper ce risque.",
+        "Plus concis : Ils collaborent depuis septembre.",
+        "Insistance assumée : Je l’ai entendu de mes propres oreilles."
+      ],
+      "keywords": [
+        "pléonasme",
+        "redondance",
+        "prévoir",
+        "anticiper",
+        "répétition",
+        "concision"
+      ]
+    },
+    {
+      "id": "paronymes",
+      "title": "Paronymes et mots voisins",
+      "category": "Vocabulaire",
+      "summary": "Une ressemblance de forme ne garantit pas une proximité de sens.",
+      "body": "Les paronymes sont des mots qui se ressemblent sans avoir le même sens. « Éminent » qualifie notamment une personne ou une chose remarquable ; « imminent » annonce ce qui est sur le point de se produire. « Évoquer » consiste à faire apparaître une idée dans le discours ; « invoquer » peut signifier faire appel à une autorité, à une règle ou à une raison. Une correction doit choisir selon le contexte, pas selon la fréquence du mot.\n\nD’autres couples demandent une vigilance de sens : une « conjecture » est une hypothèse, tandis que la « conjoncture » désigne une situation d’ensemble à un moment donné. « À l’attention de » dirige un courrier vers son destinataire ; « à l’intention de » indique à qui quelque chose est destiné ou pour qui on agit.\n\nPour vérifier, formulez mentalement une définition courte, puis remplacez le mot dans la phrase par cette définition. Les exemples du dictionnaire aident à confirmer le registre et les constructions possibles. Une liste de synonymes ne suffit pas : elle peut réunir des sens différents d’un même mot. Dans un document spécialisé, contrôlez aussi la terminologie du domaine, car un sens technique peut être plus précis que le sens courant. Si deux lectures restent possibles, demandez au contexte ou reformulez l’intention plutôt que de choisir arbitrairement.",
+      "examples": [
+        "Une chercheuse éminente ; un départ imminent.",
+        "Cette conclusion reste une conjecture.",
+        "À l’attention du service des inscriptions."
+      ],
+      "keywords": [
+        "paronyme",
+        "éminent",
+        "imminent",
+        "conjecture",
+        "conjoncture",
+        "invoquer",
+        "évoquer"
+      ]
+    },
+    {
+      "id": "anglicismes",
+      "title": "Examiner les emprunts et les calques",
+      "category": "Vocabulaire",
+      "summary": "Choisir un mot compris du public sans condamner tout emprunt à une autre langue.",
+      "body": "Un emprunt n’est pas automatiquement une faute. Certains mots venus d’autres langues sont installés dans le français ; d’autres restent propres à un domaine ou à un groupe professionnel. La question utile est celle de la compréhension : le lectorat connaît-il le terme et lui donne-t-il le même sens ? Dans un texte destiné à un large public, un équivalent français clair peut éviter une explication.\n\nLes calques sont plus discrets, car ils utilisent des mots français avec une structure ou un sens transposé. « Supporter » signifie notamment soutenir une charge ou tolérer ; pour une assistance à un utilisateur, « aider » ou « assister » peut être plus net selon le contexte. « Éventuellement » signifie « si l’occasion ou les circonstances se présentent », et non nécessairement « finalement ». Vérifiez toutefois les sens techniques attestés avant de proposer une substitution.\n\nLes recommandations varient dans la francophonie et selon les domaines. « Courriel » et « e-mail » ne se distribuent pas de la même façon dans tous les usages. Un guide peut indiquer une préférence éditoriale sans présenter une variante attestée comme universellement incorrecte. Pour un terme spécialisé, consultez une source terminologique publique, gardez une forme cohérente et donnez une définition à la première occurrence si l’enjeu de compréhension le justifie.",
+      "examples": [
+        "Pour le grand public : une date limite plutôt qu’une deadline inexpliquée.",
+        "Nous vous aiderons à configurer le compte.",
+        "Définir le terme technique avant d’utiliser sa forme courte."
+      ],
+      "keywords": [
+        "anglicisme",
+        "emprunt",
+        "calque",
+        "faux ami",
+        "terminologie",
+        "public"
+      ]
+    },
+    {
+      "id": "redaction-inclusive",
+      "aliases": [
+        "inclusive",
+        "style.inclusive",
+        "ecriture-inclusive"
+      ],
+      "title": "Rédiger de manière inclusive et lisible",
+      "category": "Rédaction",
+      "summary": "Choisir des formulations adaptées au public et respecter la manière de nommer les personnes.",
+      "body": "Une rédaction inclusive cherche à représenter les personnes sans rendre le texte difficile à lire. Plusieurs procédés sont possibles : noms collectifs, mots épicènes, doublets développés et reformulations. « L’équipe », « le personnel » ou « les personnes inscrites » conviennent dans de nombreux contextes, mais ne sont pas toujours équivalents : une équipe ne désigne pas nécessairement toutes les personnes employées.\n\nUn mot épicène possède la même forme pour plusieurs genres, comme « collègue » ou « responsable ». Son déterminant et les accords peuvent néanmoins varier. Les doublets, « les candidates et les candidats », rendent la présence des genres explicite ; leur accumulation peut alourdir une phrase. On peut les employer à un endroit stratégique, puis recourir à un collectif précis.\n\nLes formes abrégées avec point médian dépendent d’une convention et des besoins d’accessibilité du public. Elles ne doivent pas être introduites sans choix éditorial explicite, surtout dans une consigne urgente ou un document à lire à voix haute. Respectez les titres, noms et pronoms choisis par les personnes concernées. Pour la révision, vérifiez que l’inclusion conserve le champ des destinataires, les responsabilités et le niveau de précision. Aucune substitution automatique de « homme » par « personne » ne peut garantir cette fidélité dans tous les contextes.",
+      "examples": [
+        "Les personnes inscrites recevront une confirmation.",
+        "L’équipe de recherche présentera ses conclusions.",
+        "Veuillez transmettre votre candidature avant vendredi."
+      ],
+      "keywords": [
+        "inclusif",
+        "inclusive",
+        "épicène",
+        "doublet",
+        "point médian",
+        "accessibilité",
+        "genre"
+      ]
+    },
+    {
+      "id": "courriel-professionnel",
+      "title": "Écrire un courriel professionnel utile",
+      "category": "Rédaction",
+      "summary": "Mettre l’action attendue, la date et les pièces utiles à portée du lecteur.",
+      "body": "Un courriel efficace permet de comprendre rapidement pourquoi on le reçoit et ce qu’il faut faire. L’objet annonce le sujet ou l’action : « Validation du devis avant vendredi ». La première phrase fournit le contexte nécessaire, puis la demande principale. Si plusieurs actions sont attendues, une courte liste est souvent plus facile à traiter qu’un paragraphe où les échéances se perdent.\n\nPrécisez les dates plutôt que les repères relatifs lorsque le message peut être relu plus tard : « jeudi 22 octobre à 14 h » est plus robuste que « demain après-midi ». Vérifiez le destinataire, les pièces jointes et les liens avant l’envoi. Un nom de fichier explicite aide à reconnaître la bonne version. Si vous répondez à une chaîne ancienne, mettez à jour l’objet lorsque le sujet a réellement changé.\n\nLe ton peut être direct sans être abrupt : une demande formulée avec un verbe précis est souvent plus courtoise qu’une longue introduction vague. Évitez les formules qui attribuent au lecteur une faute non établie. Distinguez l’information de l’action attendue : « pour information » ne demande pas nécessairement une validation. Terminez par une formule proportionnée à la relation et au contexte ; une correspondance interne quotidienne ne demande pas le même cérémonial qu’une première prise de contact officielle.",
+      "examples": [
+        "Objet : Validation du calendrier avant le 26 octobre.",
+        "Pouvez-vous confirmer les deux dates indiquées en pièce jointe ?",
+        "Ce message est transmis pour information ; aucune réponse n’est attendue."
+      ],
+      "keywords": [
+        "courriel",
+        "mail",
+        "objet",
+        "formule",
+        "demande",
+        "échéance",
+        "professionnel"
+      ]
+    },
+    {
+      "id": "coherence-temps",
+      "title": "Garder une chronologie et des temps cohérents",
+      "category": "Rédaction",
+      "summary": "Repérer le moment de référence et les relations d’antériorité, de simultanéité et de postériorité.",
+      "body": "Les temps verbaux situent les faits par rapport à un moment de référence et expriment aussi la façon de les envisager. Dans un récit au passé, l’imparfait peut présenter une situation ou une action en cours ; le passé composé ou le passé simple fait souvent progresser les événements. Une alternance peut être justifiée. Le problème apparaît lorsqu’un changement de temps ne correspond à aucun changement de perspective identifiable.\n\nLe plus-que-parfait situe un fait avant un autre fait passé : « lorsqu’elle est arrivée, le train était parti ». Le futur antérieur marque notamment une action achevée avant un repère futur : « nous publierons le bilan quand les comptes auront été validés ». Dans le discours rapporté au passé, le conditionnel peut représenter le futur : « il a annoncé qu’il reviendrait ».\n\nPour réviser, posez quelques repères concrets sur une ligne du temps mentale : quel fait précède lequel, et depuis quel moment la personne parle-t-elle ? Vérifiez ensuite les adverbes « déjà », « encore », « désormais » et les dates. Un présent de narration peut être un choix stylistique, mais il gagne à être régulier et lisible. Ne changez pas mécaniquement tous les verbes au même temps : vous effaceriez des relations chronologiques que le texte doit conserver.",
+      "examples": [
+        "Elle a retrouvé le dossier qu’elle avait égaré.",
+        "Quand vous aurez terminé, nous relirons l’ensemble.",
+        "Il a précisé qu’il répondrait le lendemain."
+      ],
+      "keywords": [
+        "temps",
+        "chronologie",
+        "concordance",
+        "imparfait",
+        "plus-que-parfait",
+        "discours rapporté"
+      ]
+    },
+    {
+      "id": "relecture-methode",
+      "title": "Organiser une relecture en plusieurs passages",
+      "category": "Rédaction",
+      "summary": "Séparer le contrôle du sens, de la structure et des détails de forme.",
+      "body": "Une seule lecture doit souvent surveiller trop de choses à la fois. Un premier passage peut porter sur le fond : l’objectif est-il clair, les faits sont-ils exacts, les conditions et les réserves sont-elles présentes ? Un second vérifie la structure : ordre des informations, titres, paragraphes, transitions et cohérence des termes. Les corrections de phrase et d’orthographe viennent ensuite.\n\nPour les accords, repérez les noyaux des groupes plutôt que de parcourir seulement les fins de mots. Pour les chiffres, comparez les dates, les totaux et les unités avec les données d’origine. Pour la typographie, appliquez une convention explicite aux espaces, guillemets et capitales. Une lecture à voix haute peut révéler une phrase difficile, mais elle ne détecte pas tous les homophones ni les écarts de sens.\n\nLes alertes d’un outil doivent être évaluées dans leur contexte. Une suggestion peut modifier une citation, un nom propre, un terme technique ou une intention de style. Accepter toutes les propositions sans lecture n’est pas une méthode fiable. Après une correction importante, relisez la phrase entière et ses voisines : un remplacement peut changer l’accord d’un pronom ou rendre une transition incohérente. Conservez enfin une version du texte avant les transformations substantielles afin de pouvoir comparer les sens et retrouver une nuance perdue.",
+      "examples": [
+        "Passage 1 : vérifier les informations et les destinataires.",
+        "Passage 2 : contrôler les liens entre paragraphes.",
+        "Passage 3 : relire accords, homophones, chiffres et typographie."
+      ],
+      "keywords": [
+        "relecture",
+        "révision",
+        "méthode",
+        "correction",
+        "vérification",
+        "style"
+      ]
+    },
+    {
+      "id": "accords",
+      "title": "Accords : une méthode pour trouver le donneur",
+      "category": "Grammaire",
+      "summary": "Identifier les groupes et les fonctions avant de modifier une terminaison.",
+      "body": "Un accord relie un mot à l’élément qui lui transmet ses marques. Le nom commande généralement le déterminant et l’adjectif ; le sujet commande le verbe. Le participe passé suit des règles qui dépendent notamment de son auxiliaire et de la place du complément direct. Il faut donc identifier le type d’accord avant de chercher une terminaison.\n\nCommencez par délimiter les groupes. Dans « les pages du carnet sont froissées », le nom « pages » est le noyau du sujet ; « carnet » appartient à un complément. La proximité du dernier nom ne doit pas détourner l’accord. Vérifiez ensuite le nombre et le genre réels : « vous » peut désigner une seule personne et « on » peut représenter plusieurs personnes tout en gardant un verbe au singulier.\n\nPour le participe, distinguez « avoir », « être », la voix passive et les verbes pronominaux. Si un infinitif suit, examinez aussi qui accomplit l’action. Une alerte d’accord peut être incertaine lorsque plusieurs analyses sont possibles. Relisez alors le sens ou reformulez la phrase pour rendre le lien plus visible. Les articles consacrés au sujet-verbe et aux différents participes détaillent ces cas ; aucun simple rapprochement entre un mot féminin et une terminaison ne remplace cette analyse.",
+      "examples": [
+        "Les pages du carnet sont froissées.",
+        "La collection de cartes reste complète.",
+        "Les pièces que nous avons retrouvées sont classées."
+      ],
+      "keywords": [
+        "accord",
+        "accords",
+        "adjectif",
+        "participe",
+        "sujet",
+        "genre",
+        "nombre"
+      ]
+    },
+    {
+      "id": "conjugaison",
+      "title": "Conjugaison : choisir personne, temps et mode",
+      "category": "Grammaire",
+      "summary": "Distinguer la forme du verbe, sa construction et la valeur du temps choisi.",
+      "body": "Conjuguer un verbe suppose de choisir un mode, un temps et une personne. L’indicatif présente notamment des faits situés dans le temps ; le subjonctif dépend de constructions exprimant entre autres souhait, nécessité ou éventualité. Le conditionnel sert à l’hypothèse, à la politesse et au futur vu depuis un repère passé. Ces emplois ne se réduisent pas à l’opposition entre certitude et doute.\n\nLa personne vient du sujet, parfois éloigné du verbe ou représenté par un relatif : « moi qui viens ». La terminaison doit être vérifiée sur la forme complète, car des homophones peuvent correspondre à des personnes différentes. Le remplacement par une autre personne aide à distinguer futur et conditionnel : « je viendrai » devient « nous viendrons », tandis que « je viendrais » devient « nous viendrions ».\n\nLes temps composés associent un auxiliaire conjugué et un participe passé. La présence de l’auxiliaire ne dispense pas de vérifier l’accord du participe. Certains verbes sont défectifs : toutes les cases d’un tableau ne sont pas nécessairement disponibles. Pour un verbe rare, consultez les formes attestées et la construction indiquée par le dictionnaire. Les tableaux du conjugueur et les formes extraites du Wiktionnaire sont des ressources complémentaires ; une case absente ne doit pas être remplie par une forme inventée.",
+      "examples": [
+        "C’est moi qui viens vous chercher.",
+        "Si nous pouvions, nous partirions demain.",
+        "Elle a annoncé qu’elle reviendrait."
+      ],
+      "keywords": [
+        "conjugaison",
+        "mode",
+        "temps",
+        "personne",
+        "terminaison",
+        "infinitif",
+        "subjonctif"
+      ]
+    },
+    {
+      "id": "concision",
+      "title": "Écrire avec concision sans effacer les nuances",
+      "category": "Style",
+      "summary": "Retirer les détours et garder les conditions, les réserves et le niveau d’engagement.",
+      "body": "La concision consiste à faire tenir l’information utile dans une formulation proportionnée. Elle ne demande pas le plus petit nombre de mots possible. Un terme précis peut remplacer une périphrase ; une condition importante peut au contraire mériter une phrase entière. Avant d’alléger, identifiez ce que le lecteur doit comprendre ou faire.\n\nCherchez les formules qui retardent l’action principale : « dans le but de » peut souvent devenir « pour ». Une nominalisation peut se transformer en verbe lorsque cela rend l’auteur de l’action plus visible. Deux phrases qui annoncent le même résultat peuvent être réunies. Ces opérations doivent conserver le sens : « il est possible de » ne signifie pas « il faut », et « en principe » ne peut pas disparaître si le texte prévoit des exceptions.\n\nLes formules relationnelles ont aussi un rôle. Une demande réduite à un ordre sec peut changer le ton d’un courriel. Dans un texte argumentatif, une reprise peut aider le lecteur à suivre le raisonnement. Après la réécriture, comparez les deux versions : mêmes acteurs, mêmes dates, mêmes quantités, mêmes conditions et même degré de certitude ? Si une information a disparu, rétablissez-la ou expliquez pourquoi elle n’était pas nécessaire. La suggestion de concision reste un choix de rédaction, non une règle grammaticale absolue.",
+      "examples": [
+        "Pour préparer la réunion, relisez le dossier.",
+        "Nous vérifierons les montants avant validation.",
+        "Nuance conservée : Le délai peut être prolongé si une pièce manque."
+      ],
+      "keywords": [
+        "concision",
+        "allègement",
+        "style",
+        "dans le but de",
+        "en ce qui concerne",
+        "longueur"
+      ]
+    },
+    {
+      "id": "passif-et-agent",
+      "title": "Passif : retrouver l’agent et choisir le point de vue",
+      "category": "Révision",
+      "summary": "Examiner une construction passive possible sans imposer une conversion à l’actif.",
+      "body": "Le passif permet de présenter d’abord ce qui reçoit une action. Dans un compte rendu consacré à un bâtiment, commencer par « la toiture » peut être plus cohérent que commencer par le nom de l’entreprise. Le choix dépend donc du sujet du paragraphe et de ce que le lecteur connaît déjà. Pour réviser, cherchez qui agit, sur quoi porte l’action et quelle information mérite la première place. L’absence d’un agent exprimé peut être parfaitement justifiée si son identité est inconnue ou sans intérêt.\n\nLa suite « être + participe passé » ne suffit pas à reconnaître automatiquement le passif. « Les stagiaires sont arrivés » présente un temps composé actif ; « la salle est ouverte » peut décrire un état. Même un participe issu d’un verbe transitif garde parfois une lecture adjectivale. Une alerte constitue donc une invitation à lire le contexte, jamais une preuve de lourdeur.\n\nAvant de rédiger une variante active, vérifiez que l’agent est réellement connu. Ajouter « nous » ou « le service » sans information explicite inventerait une responsabilité. Conservez également le temps, la négation et les réserves. Comparez ensuite les deux versions dans le paragraphe entier : la meilleure est celle qui maintient le fil du propos.",
+      "examples": [
+        "La passerelle sera inspectée par une équipe indépendante : l’ouvrage reste le thème du rapport.",
+        "Les convocations ont été envoyées hier ; le nom de la personne qui les a expédiées est ici secondaire.",
+        "Les techniciennes sont revenues : ce temps composé actif ne devient pas un passif par la présence de « sont »."
+      ],
+      "keywords": [
+        "passif",
+        "et",
+        "agent"
+      ],
+      "sourceURLs": [
+        "https://vitrinelinguistique.oqlf.gouv.qc.ca/22950/la-grammaire/la-grammaire-actuelle/la-phrase/phrase-a-la-forme-passive"
+      ],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "negations-combinees",
+      "title": "Relire les négations combinées et les litotes",
+      "category": "Révision",
+      "summary": "Distinguer une nuance voulue d’un enchaînement difficile à interpréter.",
+      "body": "Une phrase peut combiner une négation grammaticale et une expression de sens négatif. Le résultat ne se calcule pas toujours comme une opération arithmétique. « Ce n’est pas impossible » laisse une possibilité ouverte ; cette formulation n’assure ni la réussite ni même une forte probabilité. La remplacer par « c’est certain » changerait le message. Une litote peut aussi atténuer volontairement un jugement ou donner à entendre davantage que ce qui est dit.\n\nRelisez séparément chaque proposition, puis décrivez mentalement les situations compatibles avec l’énoncé. Dans « je ne peux pas ne pas répondre », demandez si la personne affirme une obligation, une impossibilité pratique de se taire ou une résolution personnelle. Le contexte aide à choisir une formulation plus directe, mais il ne faut pas lui substituer une interprétation automatique. La négation ordinaire « ne… pas » n’est pas, à elle seule, une accumulation problématique.\n\nDans une instruction destinée à être exécutée rapidement, une phrase affirmative peut faciliter la lecture, si elle garde exactement la même portée. Dans un dialogue ou une critique mesurée, la litote peut être essentielle. Sillage signale quelques formes reconnaissables ; il ne mesure ni l’ironie, ni l’intention, ni la cohérence logique de l’ensemble du texte.",
+      "examples": [
+        "Il n’est pas impossible que le musée prolonge l’exposition : la prolongation reste incertaine.",
+        "Nous ne pouvons pas ne pas consulter les riverains : explicitez l’obligation si le contexte l’exige.",
+        "Cette réserve n’est pas sans importance : une insistance mesurée peut être voulue."
+      ],
+      "keywords": [
+        "negations",
+        "combinees"
+      ],
+      "sourceURLs": [
+        "https://vitrinelinguistique.oqlf.gouv.qc.ca/23201/la-redaction-et-la-communication/figures-de-style/figures-jouant-sur-le-sens/la-litote"
+      ],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "locutions-nominales",
+      "title": "Locutions nominales : rendre l’action visible",
+      "category": "Révision",
+      "summary": "Évaluer les constructions à verbe support sans supprimer leurs distinctions utiles.",
+      "body": "Dans « procéder à une vérification », le nom porte l’essentiel de l’action tandis que le verbe organise la construction. Une variante comme « vérifier » peut réduire le nombre de mots. Ce rapprochement ne rend pas la locution fautive : une procédure officielle, une étape identifiée ou un contraste avec une autre intervention peut justifier son emploi. Commencez par déterminer ce que le passage doit apprendre au lecteur, puis recherchez le verbe qui exprimerait cette action avec précision.\n\nLe changement demande souvent davantage qu’une substitution locale. Les compléments, le sujet et la voix peuvent devoir être réorganisés. « Le dossier fait l’objet d’une évaluation » ne précise pas qui évalue ; écrire « nous évaluons le dossier » ajoute un acteur. De même, assurer la mise en œuvre d’une mesure peut désigner une responsabilité de coordination, différente de son exécution matérielle. Une révision utile préserve ces différences.\n\nComparez la version nominale et la version verbale à voix haute. Regardez si la seconde nomme mieux l’action, conserve les étapes et s’accorde avec les termes employés ailleurs. Gardez les noms qui désignent un livrable, une rubrique ou une opération définie. Le repérage automatique reste une liste de constructions fréquentes, et non une analyse de tous les noms dérivés.",
+      "examples": [
+        "Nous procédons à une vérification des accès ; « nous vérifions les accès » convient si aucune procédure distincte n’est visée.",
+        "La cellule assure la mise en œuvre du programme : précisez si elle coordonne ou exécute.",
+        "Cette maquette fait l’objet d’une évaluation ; une variante active exige de connaître les évaluateurs."
+      ],
+      "keywords": [
+        "locutions",
+        "nominales"
+      ],
+      "sourceURLs": [
+        "https://nos-langues.canada.ca/fr/cles-de-la-redaction/communication-claire-remplacez-les-noms-par-des-verbes"
+      ],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "introductions-impersonnelles",
+      "title": "Introductions impersonnelles : annoncer ou entrer dans le propos",
+      "category": "Révision",
+      "summary": "Décider si une formule introductive guide réellement la lecture.",
+      "body": "Les formules « il est à noter que » et « il convient de rappeler que » annoncent un commentaire sur l’importance ou le statut de l’information suivante. Elles peuvent préparer une réserve, rappeler une donnée oubliée ou marquer une transition. Elles ne sont donc pas des fautes. Leur utilité diminue cependant lorsqu’elles précèdent une information banale et retardent systématiquement l’idée principale. Pour réviser, lisez la proposition qui suit sans son introduction, puis examinez ce que vous avez perdu.\n\nUne suppression peut effacer une intention. « Il convient de rappeler que la consultation reste ouverte » présente l’information comme un rappel ; « la consultation reste ouverte » la donne simplement. Si cette différence compte, gardez la formule ou expliquez plus précisément pourquoi vous rappelez le fait. Lorsque plusieurs paragraphes commencent de la même manière, variez plutôt leur organisation selon leur fonction réelle.\n\nLe pronom « il » ne renvoie pas toujours à une personne. Inversement, toute phrase contenant ce pronom n’est pas impersonnelle : « il rappelle la règle » peut avoir un sujet humain bien identifié. Le repérage de Sillage porte seulement sur quelques introductions explicites. Il ne juge pas les tournures météorologiques, toutes les constructions impersonnelles ou le degré de politesse d’un texte.",
+      "examples": [
+        "Il est à noter que les inscriptions ferment vendredi : gardez l’annonce si elle attire l’attention sur une échéance nouvelle.",
+        "Il convient de rappeler que les essais restent provisoires : le statut de rappel peut être pertinent.",
+        "Il est à noter sur la liste des bénévoles : « il » peut ici désigner une personne, hors du motif introductif en « que »."
+      ],
+      "keywords": [
+        "introductions",
+        "impersonnelles"
+      ],
+      "sourceURLs": [
+        "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26571017/phrase-de-forme-impersonnelle"
+      ],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "portee-restriction",
+      "title": "Placer seulement et les restrictions",
+      "category": "Révision",
+      "summary": "Rapprocher une restriction de l’élément qu’elle vise.",
+      "body": "Un mot comme « seulement » peut limiter une personne, une action, un moment ou une quantité. Sa position aide à comprendre cette portée, mais le contexte et l’intonation interviennent aussi. Dans un texte pratique, le lecteur ne doit pas reconstruire mentalement plusieurs interprétations. Repérez ce qui est exclu et ce qui reste autorisé, puis placez la restriction près de l’élément concerné. Si le doute demeure, développez la phrase plutôt que de déplacer mécaniquement un adverbe.\n\nLa construction « ne… que » exprime une restriction. Elle ne se réécrit pas automatiquement comme une interdiction. « Le dépôt ne reçoit que les petits appareils » définit une catégorie admise ; « le dépôt ne reçoit pas les petits appareils » affirme presque le contraire. Une relecture attentive conserve le groupe placé après « que » et vérifie les éventuels compléments qui suivent.\n\nDans une condition d’accès ou une consigne, donnez les limites concrètes : public, période, nombre d’objets ou type de justificatif. Essayez ensuite un cas admis et un cas exclu. Ce contrôle humain rend visibles les ambiguïtés que la simple correction grammaticale ne résout pas. Gardez les formulations techniques lorsqu’elles sont définies, mais expliquez leur portée à proximité.",
+      "examples": [
+        "Seules les inscriptions reçues lundi seront examinées : la restriction porte sur les inscriptions.",
+        "Les inscriptions seront examinées seulement lundi : la restriction porte sur la date de l’examen.",
+        "Le vestiaire ne garde que les petits sacs ; les valises doivent rester à l’accueil."
+      ],
+      "keywords": [
+        "portee",
+        "restriction"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "references-pronominales",
+      "title": "Rendre les reprises pronominales explicites",
+      "category": "Révision",
+      "summary": "Vérifier à qui renvoient il, elle, celui-ci et les possessifs.",
+      "body": "Un pronom évite de répéter un nom, mais il oblige le lecteur à retrouver son référent. Lorsque deux noms de même genre et de même nombre sont proches, l’accord ne suffit plus à guider cette recherche. Relisez les phrases sans supposer que le lecteur connaît déjà votre intention. Pour chaque « il », « elle », « son » ou « celle-ci », nommez mentalement la personne ou la chose concernée. Si plusieurs réponses sont plausibles, une reprise nominale peut être préférable.\n\nLa proximité donne un indice, pas une garantie. Un nom situé dans un complément peut attirer l’attention alors que le pronom reprend le thème du paragraphe. Dans un récit, le point de vue peut rendre la référence claire ; dans une instruction isolée, ce soutien disparaît. Les titres, les encadrés et les extraits copiés doivent donc pouvoir se comprendre avec moins de contexte.\n\nRépéter un nom précis n’est pas une maladresse automatique. Réintroduisez le nom du service, du document ou de la personne au moment où les rôles risquent de se confondre. Vérifiez aussi les possessifs : « son dossier » peut désigner le dossier constitué par quelqu’un ou celui qui le concerne. Une explication brève vaut mieux qu’un élégant pronom ambigu.",
+      "examples": [
+        "Inès transmet la note à Salomé ; Salomé la relira demain.",
+        "Placez la carte près du boîtier, puis allumez le boîtier.",
+        "Le dossier concernant Malik est disponible ; évitez « son dossier » si plusieurs personnes viennent d’être nommées."
+      ],
+      "keywords": [
+        "references",
+        "pronominales"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "modalisation-certitude",
+      "title": "Conserver les degrés de certitude",
+      "category": "Révision",
+      "summary": "Distinguer possibilité, probabilité, constat et engagement.",
+      "body": "Les mots « peut-être », « probablement », « semble » et « confirme » n’engagent pas le rédacteur de la même manière. Ils indiquent comment une information doit être reçue. Une révision visant la concision peut supprimer un adverbe redondant, mais elle doit conserver les limites qui expriment une incertitude réelle. Relevez d’abord les passages qui rapportent un fait observé, ceux qui avancent une hypothèse et ceux qui annoncent une décision.\n\nPour chaque affirmation, demandez sur quoi elle repose. Un essai unique, une série de mesures et une décision signée ne justifient pas la même formulation. Inutile cependant d’empiler les précautions : « il semblerait peut-être possible » peut masquer la réserve exacte. Dites plutôt ce qui demeure inconnu, sous quelle condition la proposition vaut et quand une confirmation est attendue. Le lecteur gagne ainsi une information exploitable.\n\nDans un courrier professionnel, distinguez également prévision et promesse. « Nous prévoyons une livraison mardi » annonce un calendrier estimé ; « nous nous engageons à livrer mardi » crée une attente plus forte. Avant de remplacer l’une par l’autre, vérifiez l’intention du signataire. Un outil peut signaler des formes, mais il ne connaît ni les preuves disponibles ni les engagements réels.",
+      "examples": [
+        "Les premiers relevés suggèrent une amélioration ; une seconde campagne doit la confirmer.",
+        "Nous prévoyons l’ouverture en avril, sous réserve de la réception des travaux.",
+        "Le procès-verbal confirme l’adoption de la proposition : la décision est établie par ce document."
+      ],
+      "keywords": [
+        "modalisation",
+        "certitude"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "liens-cause-consequence",
+      "title": "Expliciter les liens de cause et de conséquence",
+      "category": "Révision",
+      "summary": "Ne pas laisser un connecteur affirmer davantage que le raisonnement.",
+      "body": "Deux événements présentés à la suite ne sont pas nécessairement reliés par une cause. Dans un compte rendu, leur ordre peut simplement suivre la chronologie de l’observation. Ajouter « donc » ou « parce que » transforme ce rapprochement en raisonnement. Pour réviser, formulez le lien que vous voulez vraiment établir : succession, explication proposée, condition, conséquence attendue ou résultat constaté. Vérifiez ensuite que les informations du texte soutiennent ce lien.\n\nLorsqu’une explication reste hypothétique, attribuez-la ou nommez son statut. « L’équipe suppose que… » ne se confond pas avec « l’analyse démontre que… ». Il ne suffit pas de remplacer un connecteur pour rendre une preuve plus solide. Dans un document technique, indiquez les autres explications encore possibles ou renvoyez à la section qui décrit les observations et leurs limites.\n\nUne phrase plus directe peut séparer le fait et son interprétation. Cette séparation aide le lecteur à voir où commence le commentaire. Elle facilite aussi les mises à jour : un résultat peut rester valable alors que son explication change. La relecture doit porter sur le raisonnement entier ; aucun repérage lexical isolé ne permet de certifier une causalité ou une démonstration.",
+      "examples": [
+        "La fréquentation a augmenté après la rénovation ; les données présentées ne suffisent pas à attribuer toute la hausse aux travaux.",
+        "Le capteur ne répond plus ; l’équipe recherche si le câble ou l’alimentation est en cause.",
+        "Le local étant fermé pour travaux, la permanence se tient dans la salle voisine."
+      ],
+      "keywords": [
+        "liens",
+        "cause",
+        "consequence"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "connecteurs-logiques",
+      "title": "Choisir des connecteurs qui correspondent au lien réel",
+      "category": "Révision",
+      "summary": "Relire les articulations plutôt que varier les mots par principe.",
+      "body": "Un connecteur annonce au lecteur la relation entre deux passages. « Pourtant » prépare une opposition à une attente, « de plus » ajoute un élément et « ainsi » peut introduire une conséquence ou une illustration. Ces mots ne sont pas interchangeables. Avant de chercher une variante élégante, résumez en quelques mots la fonction du nouveau passage. Si aucun lien précis ne se dégage, le problème vient peut-être de l’ordre des idées plutôt que du vocabulaire.\n\nLa répétition d’un connecteur peut être utile dans une démonstration parallèle. Elle devient gênante si toutes les phrases semblent présenter la même relation alors que le raisonnement évolue. Relisez donc les débuts de paragraphes ensemble. Vérifiez que chacun apporte une étape identifiable et que les transitions correspondent au contenu, y compris lorsqu’un titre ou une liste interrompt le fil.\n\nCertains liens peuvent rester implicites quand les phrases se suivent naturellement. À l’inverse, un changement d’angle mérite parfois une phrase entière : « Ces résultats concernent uniquement les essais en atelier. Examinons maintenant les observations sur le terrain. » Une telle transition donne un repère concret. Un correcteur lexical ne peut pas décider seul si l’opposition annoncée est réellement justifiée.",
+      "examples": [
+        "Le prototype est léger. En revanche, son autonomie reste limitée.",
+        "Trois pièces manquent au dossier. De plus, la signature est illisible.",
+        "Les essais en laboratoire sont terminés. La section suivante présente les essais sur route."
+      ],
+      "keywords": [
+        "connecteurs",
+        "logiques"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "parallelisme-enumerations",
+      "title": "Construire des énumérations parallèles",
+      "category": "Révision",
+      "summary": "Donner aux éléments d’une liste une structure facile à comparer.",
+      "body": "Une liste permet au lecteur de comparer rapidement des éléments. Cette comparaison devient plus difficile si un élément commence par un nom, un autre par un infinitif et un troisième par une proposition complète sans raison apparente. Pour réviser, choisissez d’abord ce que la liste rassemble : des actions à accomplir, des pièces à fournir, des caractéristiques ou des conclusions. Donnez ensuite aux éléments une forme qui rend cette fonction visible.\n\nLe parallélisme n’impose pas une longueur identique. Un point peut demander une précision supplémentaire, à condition que la structure principale reste reconnaissable. Dans une consigne, commencer chaque élément par un infinitif aide à repérer les tâches. Dans un inventaire, des groupes nominaux conviennent souvent mieux. Vérifiez que chaque élément se rattache grammaticalement à l’introduction : lisez celle-ci avec chaque point séparément.\n\nConservez aussi le même niveau de détail. Mélanger une phase entière et un geste minuscule peut cacher une étape manquante. Si une action dépend d’une autre, numérotez les étapes ou explicitez la condition au lieu de laisser croire qu’elles sont indépendantes. La cohérence d’une liste se juge donc à la fois dans sa syntaxe, son ordre et son contenu.",
+      "examples": [
+        "Avant le départ : fermer les fenêtres, couper l’éclairage et remettre les clés.",
+        "Le dossier comprend une fiche signée, un plan daté et deux photographies récentes.",
+        "Installez le support, puis fixez la caméra ; ces étapes ne sont pas indépendantes."
+      ],
+      "keywords": [
+        "parallelisme",
+        "enumerations"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "chaines-complements",
+      "title": "Déplier les chaînes de compléments du nom",
+      "category": "Révision",
+      "summary": "Montrer les relations cachées dans une suite de noms.",
+      "body": "Une suite de compléments peut concentrer beaucoup d’information dans un petit espace : « le suivi de la mise à jour du registre des interventions ». Chaque groupe précise le précédent, mais le lecteur doit conserver plusieurs relations en mémoire. Pour réviser, identifiez ce qui constitue l’objet principal du passage, puis demandez qui fait quoi et à quel document ou événement chaque complément se rattache. Le nombre de mots ne suffit pas à mesurer cette difficulté.\n\nUne proposition avec un verbe peut rendre certaines relations plus visibles. Vous pouvez aussi répartir les informations entre deux phrases ou nommer d’abord le document, puis expliquer son usage. Ne supprimez pas un complément qui distingue deux procédures ou deux versions. Dans un contexte spécialisé, une chaîne apparemment lourde peut correspondre à une dénomination officielle qu’il faut conserver et présenter clairement.\n\nRelisez enfin les possessifs et les prépositions après la transformation. « L’évaluation du responsable » peut désigner l’évaluation faite par cette personne ou celle qui porte sur elle. Une variante doit lever cette ambiguïté sans choisir arbitrairement un sens. Si le texte source ne permet pas de trancher, demandez la précision à son auteur avant de réécrire.",
+      "examples": [
+        "Le registre recense les interventions ; l’équipe vérifie chaque vendredi qu’il est à jour.",
+        "Nous évaluons la procédure que le service utilise pour attribuer les badges.",
+        "Précisez si « l’examen du responsable » est conduit par le responsable ou porte sur son travail."
+      ],
+      "keywords": [
+        "chaines",
+        "complements"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "progression-information",
+      "title": "Organiser la progression de l’information",
+      "category": "Révision",
+      "summary": "Relier chaque phrase à ce que le lecteur vient d’apprendre.",
+      "body": "Un paragraphe se suit plus facilement lorsque chaque phrase trouve un point d’appui dans ce qui précède. Ce point peut être une personne, un objet, une question ou une opération déjà présentée. La phrase apporte ensuite une information nouvelle. Il ne s’agit pas d’une obligation de structure uniforme : c’est un outil de relecture pour repérer les sauts qui obligent le lecteur à reconstruire le fil.\n\nSoulignez mentalement le sujet principal de chaque phrase. Si les sujets changent constamment, cherchez si le texte décrit plusieurs aspects d’un même objet ou plusieurs étapes d’une même opération. Un titre, une transition ou un regroupement peut rendre cette organisation plus claire. À l’inverse, répéter toujours le même début peut produire une suite monotone ; une variation reste utile lorsqu’elle respecte le thème du passage.\n\nLe choix entre actif et passif peut participer à cette progression. Si le paragraphe porte sur un dossier, commencer par ce dossier aide parfois davantage que nommer soudain l’agent. Une révision cohérente compare donc les phrases ensemble. L’énoncé le plus bref ou le plus actif, pris isolément, n’est pas nécessairement celui qui s’intègre le mieux au document.",
+      "examples": [
+        "Le laboratoire reçoit les échantillons. Ceux-ci sont ensuite répartis entre deux équipes.",
+        "Le plan prévoit trois accès. L’accès nord restera réservé aux livraisons.",
+        "Après les observations de terrain, présentez explicitement le passage aux résultats de simulation."
+      ],
+      "keywords": [
+        "progression",
+        "information"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "consignes-conditions",
+      "title": "Rédiger des consignes avec leurs conditions",
+      "category": "Révision",
+      "summary": "Rendre visibles le déclencheur, l’action et le résultat attendu.",
+      "body": "Une consigne utile permet d’identifier le moment où agir, l’action à effectuer et le résultat à vérifier. Ces informations peuvent tenir en une phrase, mais elles doivent rester distinctes dans l’esprit du lecteur. Commencez par le cas concret : qui utilise la consigne, dans quelle situation et avec quel matériel ou document ? Un texte parfaitement grammatical peut rester inexécutable si une condition essentielle n’est pas donnée.\n\nPlacez une condition avant l’action lorsqu’elle détermine si l’étape doit être réalisée. Donnez ensuite le geste avec un verbe précis et, si nécessaire, le signe qui confirme sa réussite. Évitez les renvois vagues comme « faites le nécessaire » lorsque plusieurs interventions seraient possibles. N’ajoutez cependant pas une procédure inventée : les détails techniques doivent être validés par la personne compétente.\n\nTestez la consigne sur un cas ordinaire et sur un cas où la condition n’est pas remplie. Le lecteur sait-il quoi faire dans les deux situations ? Si le document contient des exceptions, rapprochez-les de la règle concernée ou indiquez clairement leur emplacement. Une bonne révision conserve également les interdictions et les limites ; la recherche d’un ton plus positif ne doit pas les faire disparaître.",
+      "examples": [
+        "Si le voyant reste orange, attendez la fin du cycle avant de retirer la carte.",
+        "Après l’envoi, vérifiez que le numéro de réception apparaît à l’écran.",
+        "Pour un dossier incomplet, indiquez les pièces manquantes avant de demander un nouvel examen."
+      ],
+      "keywords": [
+        "consignes",
+        "conditions"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "quantites-et-generalisation",
+      "title": "Préciser les quantités et les généralisations",
+      "category": "Révision",
+      "summary": "Dire à quel ensemble s’appliquent tous, certains, souvent et la plupart.",
+      "body": "Une affirmation peut sembler plus générale qu’elle ne l’est réellement. « Les usagers préfèrent ce format » ne dit pas si l’on parle des personnes interrogées, de tous les abonnés ou d’un groupe observé pendant une journée. Pour réviser, cherchez l’ensemble auquel chaque quantité ou fréquence se rapporte. Nommez cet ensemble lorsque son absence pourrait changer l’interprétation. La précision attendue dépend du document : une note interne et un bilan public n’ont pas toujours besoin du même détail.\n\nLes mots « tous », « aucun », « toujours » et « jamais » engagent fortement l’énoncé. Vérifiez qu’ils correspondent aux informations disponibles. À l’inverse, « certains » ou « souvent » ne remplacent pas utilement un nombre déjà connu si le lecteur doit prendre une décision à partir de ce nombre. Donnez la période, le périmètre et, pour une proportion, la base de calcul pertinente.\n\nLa négation mérite une attention supplémentaire. « Tous les dossiers ne sont pas complets » peut laisser hésiter sur le nombre de dossiers incomplets. Préférez expliciter ce que vous savez, sans transformer une absence d’unanimité en refus général. La reformulation exige ici une connaissance des faits ; un outil ne peut pas choisir la quantité à votre place.",
+      "examples": [
+        "Parmi les vingt dossiers examinés mardi, trois restent incomplets.",
+        "Certains répondants demandent un format papier ; cette observation ne décrit pas tous les abonnés.",
+        "Aucun des cinq appareils testés n’a redémarré pendant la séance : le périmètre du constat est explicite."
+      ],
+      "keywords": [
+        "quantites",
+        "et",
+        "generalisation"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "ne-expletif",
+      "title": "Reconnaître le ne explétif",
+      "category": "Révision",
+      "summary": "Éviter de prendre tout ne isolé pour une négation.",
+      "body": "Dans certaines constructions de langue soutenue, « ne » peut apparaître sans exprimer une négation. On parle alors de « ne explétif ». Il se rencontre notamment après certaines expressions de crainte et dans des subordonnées introduites par « avant que ». Sa présence ne signifie donc pas automatiquement que l’événement décrit n’aura pas lieu. Pour comprendre une phrase, examinez l’expression qui introduit la subordonnée et cherchez les autres marques éventuelles de négation.\n\nComparez « je crains qu’il ne parte » et « je crains qu’il ne parte pas ». La première phrase présente le départ comme redouté ; la seconde redoute l’absence de départ. Le mot « pas » change ici l’interprétation. En révision, supprimer ou ajouter une marque sans lire la construction complète peut renverser le sens. L’omission d’un « ne » explétif admis ne transforme pas à elle seule la phrase en faute.\n\nCette possibilité ne justifie pas l’ajout de « ne » dans toutes les subordonnées. Vérifiez les constructions douteuses dans une référence grammaticale. Dans un document destiné à un large public, une phrase plus simple peut éviter une hésitation, à condition de conserver la relation temporelle, la crainte ou la comparaison. Sillage ne prétend pas analyser automatiquement tous ces emplois.",
+      "examples": [
+        "Fermez le portail avant que les visiteurs n’arrivent : leur arrivée n’est pas niée.",
+        "Je crains que le colis ne parte aujourd’hui : c’est son départ qui est redouté.",
+        "Je crains que le colis ne parte pas aujourd’hui : c’est cette fois l’absence de départ qui inquiète."
+      ],
+      "keywords": [
+        "ne",
+        "expletif"
+      ],
+      "sourceURLs": [
+        "https://nos-langues.canada.ca/fr/cles-de-la-redaction/ne-expletif"
+      ],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "gerondif-et-agent",
+      "title": "Gérondif : vérifier qui accomplit l’action",
+      "category": "Révision",
+      "summary": "Éviter un rattachement qui prête une action au mauvais sujet.",
+      "body": "Le gérondif, généralement construit avec « en » et un participe présent, présente une action en relation avec celle de la proposition principale. Dans la rédaction courante, son agent doit pouvoir être identifié sans hésitation ; le rattachement au sujet principal constitue le repère habituel. Quand une phrase commence par « en ouvrant la porte », le lecteur attend donc de découvrir qui ouvre cette porte. Un objet inanimé placé ensuite comme sujet peut produire une lecture involontairement étrange.\n\nPour réviser, transformez temporairement le gérondif en proposition complète : « lorsque la gardienne ouvre la porte ». Comparez ce sujet à celui du verbe principal. Si les agents diffèrent, la proposition développée est souvent plus claire. Elle permet aussi de préciser si le rapport est temporel, causal ou simplement concomitant. N’imposez pas un lien de cause quand le texte ne décrit qu’une simultanéité.\n\nCertaines expressions figées et certains contextes littéraires suivent des usages particuliers ; une formule isolée ne suffit donc pas à condamner une phrase. Dans une notice ou un compte rendu, privilégiez surtout l’absence d’ambiguïté. Vérifiez les pronoms, les sujets implicites et le résultat de la transformation avant de retenir une nouvelle version. Aucun changement automatique d’agent ne serait fiable.",
+      "examples": [
+        "En ouvrant la porte, la gardienne découvre une enveloppe sur le seuil.",
+        "Lorsque la gardienne ouvre la porte, une enveloppe tombe : la proposition distingue les deux sujets.",
+        "En relisant les relevés, nous repérons une date manquante : le même groupe relit et repère."
+      ],
+      "keywords": [
+        "gerondif",
+        "et",
+        "agent"
+      ],
+      "sourceURLs": [
+        "https://ameliorer-ses-ecrits.univ-cotedazur.fr/wp-content/ressources/PHRASES.publi/auroraW/co/07_DifficultesGerondif.html"
+      ],
+      "provenance": "Texte et exemples originaux Sillage, 2026. Références de vérification, sans reproduction."
+    },
+    {
+      "id": "arbre-syntaxique",
+      "title": "Lire un arbre syntaxique",
+      "category": "Syntaxe",
+      "summary": "Partir de la structure proposée pour relire une phrase, sans confondre analyse et correction.",
+      "body": "Un arbre syntaxique décrit les liens proposés entre les mots d’une phrase. Il ne représente ni leur importance littéraire ni l’ordre dans lequel il faudrait les lire. Commencez par la racine, puis repérez le sujet, les objets et les groupes qui précisent les circonstances. Revenez ensuite au texte continu : une relation isolée ne suffit pas à expliquer toute l’interprétation.\n\nDans une représentation par dépendances, un mot est relié à une tête. Plusieurs mots d’un même groupe peuvent ainsi dépendre d’un nom central, tandis que ce nom dépend d’un verbe. La disposition des lignes dans l’arbre sert à montrer ces emboîtements ; elle ne signifie pas que les mots éloignés dans l’affichage seraient éloignés dans la phrase. Les signes de ponctuation peuvent également recevoir un lien.\n\nL’analyse automatique reste une hypothèse. Une coordination, un nom propre ou une ellipse peuvent modifier le choix de la racine et plusieurs rattachements à la fois. Si un résultat surprend, relisez d’abord la phrase avec son contexte, puis comparez les lectures possibles. Ne changez pas un texte correct pour rendre son arbre plus régulier. Une phrase volontairement ambiguë ou un fragment de dialogue peut être pertinent pour le lecteur.",
+      "examples": [
+        "La gardienne ferme le portail après la dernière visite : recherchez d’abord le verbe principal.",
+        "Dans « le carnet de la stagiaire », plusieurs mots s’organisent autour du nom « carnet ».",
+        "Un titre comme « Retour au village » peut être utile sans présenter une phrase verbale complète."
+      ],
+      "keywords": [
+        "arbre",
+        "syntaxique"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/fr/index.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "tetes-dependances",
+      "title": "Tête, dépendant et rattachement",
+      "category": "Syntaxe",
+      "summary": "Comprendre quel élément en précise un autre et repérer les rattachements ambigus.",
+      "body": "La tête d’un groupe est le mot autour duquel les autres éléments s’organisent dans la représentation choisie. Dans un groupe nominal simple, il s’agit souvent du nom. Un adjectif, un déterminant ou un autre groupe peut lui apporter une précision. La tête du groupe entretient à son tour un lien avec le reste de la phrase.\n\nUn rattachement répond à une question locale : quel mot ce complément précise-t-il ici ? Dans « le portrait de la voisine au manteau bleu », le groupe final peut, selon le contexte, décrire la voisine ou situer le portrait. L’arbre choisit une organisation, mais ce choix ne démontre pas que le lecteur retiendra la même interprétation. Déplacez mentalement le complément ou remplacez le nom visé pour tester votre intention.\n\nLe mot « tête » appartient à un modèle d’analyse ; il ne désigne pas nécessairement le mot le plus informatif. Les modèles peuvent aussi traiter différemment certains mots grammaticaux. Pour réviser, explicitez les rattachements qui importent au sens, surtout dans les consignes, descriptions techniques et phrases contenant plusieurs personnes. Une formulation légèrement plus longue vaut parfois mieux qu’un complément bref dont la portée demeure incertaine.",
+      "examples": [
+        "Nous avons photographié le bateau avec un drone : le complément décrit le moyen de photographier.",
+        "La notice du fabricant récemment révisée peut demander une reformulation si le document visé reste ambigu.",
+        "La clé du bureau située sous le comptoir : précisez quel objet se trouve sous le comptoir."
+      ],
+      "keywords": [
+        "tetes",
+        "dependances"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/fr/index.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "lemme-forme",
+      "title": "Lemme, forme et catégorie grammaticale",
+      "category": "Lexicologie",
+      "summary": "Distinguer la forme rencontrée, sa forme de classement et son rôle dans la phrase.",
+      "body": "La forme est le mot tel qu’il apparaît dans le texte. Le lemme est une forme de classement qui rassemble généralement plusieurs variantes fléchies : un infinitif pour un verbe, un singulier pour un nom, ou une forme de référence pour un adjectif. Cette convention facilite les recherches et les regroupements sans remplacer la graphie originale.\n\nUne même forme peut correspondre à plusieurs analyses. « Livre » peut désigner un objet, une unité ou une forme du verbe « livrer ». La proximité des lettres ne suffit donc pas à décider du lemme ou du sens. La catégorie proposée et les mots voisins apportent des indices. Un nom propre, une abréviation ou un usage technique peuvent néanmoins demander une lecture particulière.\n\nPour consulter un dictionnaire, partez de la forme exacte, puis examinez les lemmes explicitement associés. Dans une recherche statistique, vérifiez si les chiffres concernent la forme ou l’ensemble des formes du lemme : ce ne sont pas les mêmes quantités. Pour corriger, conservez les accords exigés par la phrase. Remplacer une forme fléchie par le lemme trouvé dans une liste produirait souvent une construction incorrecte, même si la relation lexicale est juste.",
+      "examples": [
+        "« Nous écrivions » renvoie au lemme « écrire », tout en conservant ses marques de personne et de temps.",
+        "Dans « cette livre de farine », le contexte conduit à un nom différent de celui de « ce livre illustré ».",
+        "Une fréquence du lemme « aller » ne se confond pas avec la fréquence de la seule forme « allons »."
+      ],
+      "keywords": [
+        "lemme",
+        "forme"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "objets-complements",
+      "title": "Objet direct, objet indirect et complément oblique",
+      "category": "Syntaxe",
+      "summary": "Examiner la construction du verbe avant de classer un complément.",
+      "body": "Les verbes ne construisent pas tous leurs compléments de la même manière. Dans « elle prépare le dossier », le groupe nominal suit directement le verbe. Dans « elle répond au service », une préposition intervient. Le choix du complément appartient à la construction et au sens du verbe : il ne suffit pas de reconnaître un nom ou une personne.\n\nLes étiquettes d’un analyseur ne se superposent pas toujours aux termes de la grammaire scolaire. Dans les dépendances universelles du français, un groupe prépositionnel peut recevoir un lien oblique, tandis que certains pronoms compléments reçoivent un lien d’objet indirect. Un intitulé « oblique » ne veut donc pas dire que le complément serait incorrect, facultatif ou négligeable.\n\nPour relire, cherchez d’abord ce qui est construit par le verbe, puis les informations qui situent l’action. La suppression d’un complément est un indice possible, pas une preuve suffisante : un complément de verbe peut être laissé sous-entendu. Vérifiez la préposition dans le sens précis employé, puis les reprises pronominales. Une reformulation active ou une traduction littérale peut changer la construction ; relisez alors le verbe et ses compléments ensemble.",
+      "examples": [
+        "La bénévole remet le dossier à sa collègue : les deux groupes ne remplissent pas le même rôle.",
+        "Nous parlons du projet et nous examinons le projet : la construction change avec le verbe.",
+        "Elle lui répond calmement : le pronom complément apparaît avant le verbe conjugué."
+      ],
+      "keywords": [
+        "objets",
+        "complements"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/fr/index.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "attribut-copule",
+      "title": "Attribut et copule dans une analyse",
+      "category": "Syntaxe",
+      "summary": "Lire les phrases qui attribuent une propriété ou une identité au sujet.",
+      "body": "Une phrase peut attribuer une propriété ou une identité au sujet plutôt que décrire une action exercée sur un objet. Dans « la salle est calme », « calme » caractérise la salle. Dans « sa voisine est médecin », le nom contribue à identifier la profession. Cette lecture se distingue de celle d’un objet sur lequel agirait le sujet.\n\nCertaines représentations placent le mot qui porte la propriété au centre de la proposition. Le verbe de liaison reçoit alors une relation de copule. Voir un adjectif ou un nom à la racine n’est donc pas nécessairement une erreur de l’analyseur. Cette convention ne supprime pas le rôle du verbe dans le temps, le mode, la négation ou l’accord de la phrase.\n\nPour réviser, repérez ce qui est attribué et à quel élément cette propriété s’applique. Distinguez la propriété affirmée d’une apparence, d’un devenir ou d’une opinion rapportée : « paraît prêt » et « est prêt » n’ont pas la même portée. Vérifiez également si une formulation exprime un état ou un passif. Le contexte et le sens du participe peuvent être plus décisifs que la présence d’« être » seule.",
+      "examples": [
+        "Le couloir est silencieux : la phrase attribue une propriété au couloir.",
+        "Le dossier paraît complet : l’apparence ne constitue pas une garantie de complétude.",
+        "La porte est fermée : le contexte peut privilégier un état ou le résultat d’une action."
+      ],
+      "keywords": [
+        "attribut",
+        "copule"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/u/dep/cop.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "propositions-completives",
+      "title": "Repérer une proposition complétive",
+      "category": "Syntaxe",
+      "summary": "Distinguer un contenu complétant une expression d’une circonstance ajoutée.",
+      "body": "Une proposition complétive apporte un contenu qui complète un verbe, un adjectif ou certaines autres expressions. Dans « nous pensons que la séance sera brève », le contenu pensé est donné par la proposition introduite par « que ». Ce contenu possède son propre verbe et peut avoir un sujet différent de celui de la proposition principale.\n\nPour l’identifier, ne vous contentez pas du mot introducteur. « Que » apparaît aussi dans d’autres constructions, notamment certaines relatives. Cherchez ce que la proposition complète et demandez-vous quel contenu est annoncé, supposé, souhaité ou constaté. Dans une analyse par dépendances, le lien peut relier les deux noyaux de proposition, même si plusieurs mots les séparent dans l’ordre du texte.\n\nLa révision porte ensuite sur le mode, les reprises et la portée de l’affirmation. « Nous savons que » ne présente pas le même degré d’engagement que « nous supposons que ». Une citation, un conditionnel ou une négation peuvent aussi modifier cette portée. Si plusieurs complétives s’enchaînent, explicitez qui parle ou pense à chaque niveau. Une division en phrases courtes peut aider, à condition de conserver l’attribution et les réserves du propos.",
+      "examples": [
+        "La coordinatrice confirme que le chantier commencera lundi : le contenu confirmé suit le verbe.",
+        "Nous souhaitons que les places restent accessibles : le souhait ne décrit pas un fait acquis.",
+        "Paul pense que Léa estime que le devis est incomplet : vérifiez les deux attributions."
+      ],
+      "keywords": [
+        "propositions",
+        "completives"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/u/dep/ccomp.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "relatives-et-antecedents",
+      "title": "Relatives et choix de l’antécédent",
+      "category": "Syntaxe",
+      "summary": "Relier une proposition à l’élément qu’elle précise sans laisser de référent hésitant.",
+      "body": "Une proposition relative précise généralement un nom ou un groupe auquel elle se rattache. Son pronom relatif remplit aussi une fonction à l’intérieur de la proposition. Il faut donc lire simultanément le lien avec l’antécédent et la construction interne : le mot repris n’est pas seulement un voisin placé avant « qui » ou « que ».\n\nQuand plusieurs noms sont disponibles, le lecteur peut hésiter sur l’antécédent. L’accord fournit parfois un indice, mais il ne remplace pas toujours une désignation explicite. Dans les textes techniques ou administratifs, rapprocher la relative du nom qu’elle précise aide souvent. Une reprise nominale est préférable si un déplacement conserverait plusieurs lectures possibles ou produirait un autre rattachement ambigu.\n\nLa ponctuation peut également modifier l’information apportée. Une relative détachée ajoute volontiers une précision sur un ensemble déjà identifié ; une relative intégrée peut contribuer à délimiter l’ensemble visé. Cette différence est importante pour les consignes et les conditions d’accès. Ne supprimez donc pas des virgules ou une relative uniquement pour raccourcir. Vérifiez d’abord quelles personnes ou quels objets la phrase inclut, et si cette sélection correspond à votre intention.",
+      "examples": [
+        "Les dossiers qui portent une signature seront examinés : la relative délimite l’ensemble retenu.",
+        "Cette passerelle, qui vient d’être repeinte, reste ouverte : l’ouvrage est déjà identifié.",
+        "La photographie de la chercheuse qui manque au dossier : précisez ce qui manque réellement."
+      ],
+      "keywords": [
+        "relatives",
+        "et",
+        "antecedents"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/u/dep/acl.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "subordonnees-circonstancielles",
+      "title": "Lire les propositions circonstancielles",
+      "category": "Syntaxe",
+      "summary": "Repérer les conditions, circonstances et articulations sans les confondre avec des preuves.",
+      "body": "Une proposition circonstancielle situe une action ou une affirmation dans un cadre de temps, de condition, de but, de concession ou dans une autre relation. Sa fonction dépend de la construction entière. Un connecteur constitue un indice utile, mais certains mots changent de valeur selon le contexte et certaines relations restent implicites.\n\nDans un arbre, le lien peut rattacher le noyau de cette proposition à celui qu’elle modifie. Cela ne démontre pas que la relation décrite est vraie dans le monde. Une phrase peut exprimer grammaticalement une cause que ses données ne prouvent pas. Pour relire un raisonnement, distinguez donc l’organisation syntaxique de la justification apportée par les observations, les témoignages ou les documents cités.\n\nVérifiez enfin la portée de la circonstance. Une condition placée en tête peut sembler concerner toute une série de consignes, alors qu’elle ne vise que la première. Une proposition finale peut également se rattacher à deux actions voisines. Rapprochez les éléments concernés ou répétez le cadre lorsque cela clarifie le texte. Conservez les nuances : « même si », « si » et « après que » ne construisent pas le même rapport entre les événements.",
+      "examples": [
+        "Si le témoin reste allumé, attendez avant de retirer la carte : la condition borne la consigne.",
+        "L’équipe poursuit les relevés bien que la pluie s’intensifie : la concession demeure pertinente.",
+        "Le local a rouvert après les travaux : la succession ne démontre pas, à elle seule, une cause."
+      ],
+      "keywords": [
+        "subordonnees",
+        "circonstancielles"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/u/dep/advcl.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "infinitives-controle",
+      "title": "Infinitif et personne qui accomplit l’action",
+      "category": "Syntaxe",
+      "summary": "Vérifier qui agit lorsque le sujet d’un infinitif reste sous-entendu.",
+      "body": "Un infinitif peut désigner une action dont le sujet n’est pas exprimé à côté du verbe. Le lecteur doit retrouver cette personne ou ce groupe à partir de la construction et du contexte. Dans « elle promet de revenir », celle qui promet est normalement celle qui reviendra. Une autre construction peut organiser autrement la répartition des rôles.\n\nLes analyseurs distinguent certaines propositions à sujet dépendant d’un élément extérieur et d’autres compléments propositionnels. Ces conventions servent à représenter la structure ; elles ne dispensent pas de lire les participants. Pour tester votre phrase, développez provisoirement l’infinitif en une proposition avec un sujet exprimé. Si vous hésitez à choisir ce sujet, le lecteur peut rencontrer la même difficulté.\n\nCette vérification est particulièrement utile après des verbes de demande, de permission, de promesse ou de perception et dans les consignes. Nommer la personne responsable peut éviter un engagement involontaire ou une instruction adressée au mauvais groupe. Ne remplacez pas systématiquement tous les infinitifs : ils allègent souvent la rédaction lorsque les rôles sont clairs. Préservez aussi le mode d’énonciation ; une promesse, une autorisation et une simple possibilité ne constituent pas le même acte.",
+      "examples": [
+        "La responsable promet de rappeler demain : c’est normalement elle qui rappellera.",
+        "La responsable demande au prestataire de rappeler demain : la personne attendue n’est plus la même.",
+        "Avant de transmettre le formulaire, vérifiez les coordonnées du destinataire : la consigne suppose un même exécutant."
+      ],
+      "keywords": [
+        "infinitives",
+        "controle"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/u/dep/xcomp.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "coordination-et-portee",
+      "title": "Coordination et portée des mots partagés",
+      "category": "Syntaxe",
+      "summary": "Examiner ce qui se distribue réellement entre les éléments reliés.",
+      "body": "La coordination rapproche des mots, des groupes ou des propositions. Ces éléments peuvent partager un sujet, un complément, une négation ou une autre information qui n’est exprimée qu’une fois. La difficulté de lecture vient souvent de cette portée commune, plutôt que du choix de « et » ou de « ou » pris isolément.\n\nDans un arbre de dépendances, le premier élément peut servir de point d’attache aux suivants. Cette convention graphique n’affirme pas qu’il serait plus important. Pour relire, développez les éléments coordonnés comme s’ils formaient des propositions distinctes. Vérifiez alors que chacun reçoit le bon sujet et que les compléments distribués conviennent à tous les verbes. Deux verbes voisins peuvent exiger des constructions différentes.\n\nLes conditions et les restrictions demandent une attention particulière. Dans une liste de pièces à fournir, un adjectif final peut sembler qualifier tous les documents ou seulement le dernier. Une répétition mesurée précise parfois cette portée plus efficacement qu’une virgule. Conservez enfin les distinctions de sens : « et » peut réunir des exigences cumulatives, tandis que « ou » peut ouvrir plusieurs possibilités. Le contexte doit indiquer si elles sont exclusives, cumulables ou laissées au choix.",
+      "examples": [
+        "Apportez une photographie récente et une attestation récente : la répétition rend la portée explicite.",
+        "Le service examine le dossier et répond au candidat : chaque verbe conserve sa construction.",
+        "Une signature électronique ou manuscrite est acceptée : précisez si les deux sont admises pour un même envoi."
+      ],
+      "keywords": [
+        "coordination",
+        "et",
+        "portee"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/u/dep/conj.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "apposition-detachement",
+      "title": "Apposition et information détachée",
+      "category": "Syntaxe",
+      "summary": "Repérer la précision ajoutée et vérifier ce qu’elle reprend.",
+      "body": "Une apposition nominale ajoute une désignation ou une précision à un autre groupe nominal. Elle peut nommer une fonction, identifier une personne ou reformuler une expression. Les virgules, parenthèses ou tirets aident parfois à la reconnaître, mais la ponctuation ne suffit pas : toutes les informations détachées ne sont pas des appositions nominales.\n\nDemandez-vous d’abord si les deux expressions désignent, dans ce contexte, la même entité. Examinez ensuite la place de la précision et la personne à laquelle elle se rattache. Dans une phrase mentionnant plusieurs intervenants, une fonction ajoutée après un nom peut être attribuée au mauvais personnage. Rapprocher les expressions ou répéter un nom évite alors un contresens sans modifier les faits.\n\nLa révision consiste également à apprécier la quantité d’information détachée. Une précision courte peut aider immédiatement ; plusieurs incises successives interrompent le fil de la phrase. Si la parenthèse porte une réserve essentielle, sa transformation en phrase indépendante peut la rendre plus visible. Ne la supprimez pas pour alléger sans vérifier sa fonction. Distinguez enfin l’identité, la fonction et l’opinion : une qualification évaluative n’est pas une simple information administrative.",
+      "examples": [
+        "Mina, responsable des inscriptions, répondra aux demandes : la fonction se rattache à Mina.",
+        "Le comité accueille une nouvelle collègue, la géologue du projet : les deux désignations reprennent la même personne.",
+        "La livraison, prévue vendredi sous réserve de réception des pièces, reste conditionnelle."
+      ],
+      "keywords": [
+        "apposition",
+        "detachement"
+      ],
+      "sourceURLs": [
+        "https://universaldependencies.org/u/dep/appos.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "interrogation-inversion",
+      "title": "Questions, inversion et ordre des mots",
+      "category": "Grammaire",
+      "summary": "Choisir une forme interrogative claire et adaptée au registre.",
+      "body": "Une question peut prendre plusieurs formes en français : l’intonation avec l’ordre habituel, une construction avec « est-ce que » ou une inversion. Ces formes ne sont pas interchangeables dans tous les registres et toutes les situations. Une question brève dans un dialogue n’appelle pas nécessairement la même rédaction qu’un questionnaire destiné à des lecteurs variés.\n\nL’ordre des mots peut éloigner le sujet de son verbe et compliquer une lecture automatique. Pour relire, rétablissez mentalement une phrase déclarative afin d’identifier les participants, puis revenez à la question. Vérifiez la place des pronoms et les traits d’union lorsqu’une inversion est choisie. Évitez de cumuler des marques de question qui appartiennent à des constructions différentes.\n\nUne interrogation indirecte demande une autre organisation : elle s’insère dans une phrase déclarative et ne reprend pas automatiquement toutes les marques de la question directe. Contrôlez également ce que la question présuppose. « Pourquoi avez-vous refusé ? » affirme implicitement l’existence d’un refus ; si ce fait n’est pas établi, une question préalable plus ouverte sera plus exacte. La clarté tient ainsi autant à l’information supposée qu’à la correction de l’ordre des mots.",
+      "examples": [
+        "À quelle heure le service ouvre-t-il ? La question directe utilise ici l’inversion.",
+        "Je voudrais savoir à quelle heure le service ouvre : la question est rapportée indirectement.",
+        "Avez-vous reçu le dossier ? Cette question précède utilement une demande d’explication sur son traitement."
+      ],
+      "keywords": [
+        "interrogation",
+        "inversion"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "ellipses-et-fragments",
+      "title": "Ellipses, titres et phrases fragmentaires",
+      "category": "Syntaxe",
+      "summary": "Reconnaître les éléments sous-entendus sans imposer une phrase complète partout.",
+      "body": "Une ellipse laisse un élément sous-entendu parce que le contexte permet de le retrouver. Les titres, légendes, notes et dialogues utilisent fréquemment des formulations sans verbe conjugué. Leur brièveté peut être efficace. L’absence d’un élément attendu dans une phrase scolaire ne constitue donc pas, à elle seule, une faute dans le texte réel.\n\nPour relire, identifiez le genre et la situation. Dans une série de réponses, un groupe nominal peut reprendre le cadre de la question précédente. Dans une consigne isolée, la même brièveté peut laisser l’action ou la personne responsable indéterminée. Développez provisoirement le fragment pour vérifier ce que vous supposez partagé avec le lecteur. Si plusieurs développements restent possibles, ajoutez l’élément décisif.\n\nLes analyseurs doivent choisir un centre et des relations même lorsque le texte est fragmentaire. Le résultat peut alors sembler inhabituel sans que la formulation soit inutilisable. Ne réécrivez pas un titre uniquement pour obtenir un verbe à la racine. En revanche, rétablissez le contexte nécessaire dans les documents qui circulent séparément : une note comprise dans une réunion peut devenir obscure une semaine plus tard, pour une autre équipe ou hors de la conversation initiale.",
+      "examples": [
+        "Réponse attendue avant vendredi : un titre de rubrique peut prendre cette forme brève.",
+        "— Qui assure la permanence ? — L’équipe du matin : la réponse reprend le cadre de la question.",
+        "Pièces manquantes : précisez les pièces concernées si la note doit circuler seule."
+      ],
+      "keywords": [
+        "ellipses",
+        "et",
+        "fragments"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "ponctuation-et-structure",
+      "title": "Ponctuation et rattachements syntaxiques",
+      "category": "Syntaxe",
+      "summary": "Faire correspondre les pauses graphiques à l’organisation du sens.",
+      "body": "La ponctuation aide le lecteur à construire des groupes et à reconnaître les limites entre propositions. Elle ne transcrit pas simplement les pauses de la voix. Une virgule peut isoler une précision ; un point peut rendre autonome une étape du raisonnement. Le choix modifie parfois la portée d’une restriction, l’attribution d’un propos ou le lien entre deux idées.\n\nPour relire, repérez d’abord les principales propositions et les éléments détachés. Vérifiez ensuite que chaque signe aide à retrouver cette organisation. Une pause souhaitée à l’oral ne justifie pas toujours une virgule entre des éléments fortement liés. À l’inverse, une phrase grammaticalement complète peut demander une division si elle oblige le lecteur à conserver trop d’informations avant de comprendre le lien essentiel.\n\nUn analyseur peut utiliser la ponctuation comme indice et lui attribuer des relations dans l’arbre. Cette interprétation ne prouve pas qu’un signe serait obligatoire ou interdit dans tous les styles. Comparez plusieurs versions et lisez-les dans leur contexte. Si la division d’une phrase supprime une condition ou détache une réserve de l’affirmation qu’elle limite, rétablissez ce lien. La lisibilité s’améliore lorsque le découpage graphique et les relations voulues restent cohérents.",
+      "examples": [
+        "Le laboratoire est fermé pour maintenance. Les échantillons seront reçus demain : deux informations deviennent nettement distinctes.",
+        "Les dossiers incomplets, qui ne seront pas examinés aujourd’hui, restent conservés au service.",
+        "Si le voyant clignote, attendez : la condition reste liée à l’instruction."
+      ],
+      "keywords": [
+        "ponctuation",
+        "et",
+        "structure"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "polysemie-homonymie",
+      "title": "Sens, polysémie et homonymes",
+      "category": "Lexicologie",
+      "summary": "Choisir la bonne notice et comparer les sens avant de transférer une information.",
+      "body": "Une même graphie peut renvoyer à plusieurs mots ou à plusieurs sens. Les dictionnaires répartissent ces informations selon leurs conventions éditoriales et les données disponibles. Une notice distincte peut correspondre à une autre catégorie grammaticale, à une autre origine ou à un choix de classement ; elle ne doit pas être fusionnée automatiquement avec ses voisines.\n\nCommencez par la phrase où le mot apparaît. Repérez sa catégorie, son domaine et la construction qui l’entoure, puis consultez les sens compatibles. Un synonyme approprié dans un sens peut être inexact dans un autre. Une marque « vieilli » ou « technique » peut ne concerner qu’un emploi particulier. Les exemples sont utiles pour vérifier le contexte, sans constituer une liste exhaustive de tous les usages possibles.\n\nCette distinction compte aussi pour les informations historiques et statistiques. Une citation ancienne de la même graphie ne prouve pas que le sens moderne existait déjà. Une fréquence de forme peut réunir des usages que le corpus ne distingue pas. Lorsque la source permet une sélection par notice, conservez cette sélection pendant la consultation. Si le lien reste incertain, présentez l’information avec son contexte au lieu de lui attribuer une précision que les données ne fournissent pas.",
+      "examples": [
+        "« Livre » peut désigner un ouvrage ou une unité de masse : vérifiez la notice consultée.",
+        "Un emploi informatique de « fenêtre » ne reçoit pas automatiquement les exemples d’architecture du même mot.",
+        "La marque « familier » attachée à un sens ne qualifie pas nécessairement tous les emplois de la graphie."
+      ],
+      "keywords": [
+        "polysemie",
+        "homonymie"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "histoire-attestations",
+      "title": "Dates citées et histoire d’un mot",
+      "category": "Lexicologie",
+      "summary": "Lire les indices historiques sans transformer une mention de date en première attestation.",
+      "body": "Une date présente dans une notice peut renvoyer à une œuvre citée, à une édition, à un événement évoqué ou à une étape de l’histoire du mot. Ces rôles ne sont pas équivalents. Avant de construire une chronologie, lisez le contexte exact et identifiez ce qui est effectivement daté. Une année isolée ne prouve pas la naissance du mot.\n\nUne première attestation suppose un travail documentaire portant sur un emploi déterminé. La plus ancienne citation disponible dans un corpus limité n’est que la plus ancienne de cette sélection. Une réédition peut être récente alors que le texte est ancien ; une citation ancienne peut également employer la graphie dans un autre sens. Conservez donc la référence complète et les indications d’incertitude.\n\nPour rédiger, préférez une formulation proportionnée aux données : « cette notice cite un exemple daté de… » décrit une observation, tandis que « le mot apparaît pour la première fois en… » affirme beaucoup davantage. Les marques de registre et les définitions peuvent éclairer une évolution sémantique, mais elles demandent le même examen du sens. Lorsque les preuves manquent, laissez la période indéterminée. Une chronologie prudente et sourcée est plus utile qu’une courbe précise en apparence dont les points reposent sur des suppositions.",
+      "examples": [
+        "Une édition de 2004 peut reproduire un texte écrit un siècle auparavant : les deux dates ont des rôles différents.",
+        "La plus ancienne référence affichée décrit le corpus consulté, pas nécessairement le premier emploi du mot.",
+        "Un sens aujourd’hui technique peut avoir une histoire différente d’un autre sens de la même graphie."
+      ],
+      "keywords": [
+        "histoire",
+        "attestations"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "frequences-corpus",
+      "title": "Interpréter une fréquence de corpus",
+      "category": "Lexicologie",
+      "summary": "Comparer des valeurs dont l’unité, le corpus et l’objet compté sont identifiés.",
+      "body": "Une fréquence décrit des occurrences dans un corpus déterminé. Elle ne constitue pas une propriété immuable du mot et ne mesure ni sa qualité ni sa pertinence dans votre phrase. Le genre des textes, leur époque, la sélection des documents et la manière de compter influencent les résultats. Une valeur sans unité ni origine serait difficile à interpréter.\n\nUne fréquence par million rapporte le compte à la taille du corpus. Elle facilite certaines comparaisons, sans rendre identiques un corpus de livres et un corpus de sous-titres. Dans Lexique, les valeurs de forme et de lemme répondent à des questions différentes : l’une concerne une graphie, l’autre regroupe des formes selon l’analyse de la base. Vérifiez également la catégorie grammaticale de la ligne consultée.\n\nUne valeur nulle signifie une absence dans le comptage fourni, pas une impossibilité en français. Une donnée manquante signifie que la source ne permet pas ce chiffre ; elle ne doit pas devenir zéro. Pour choisir un mot, examinez son sens, son registre et votre public avant sa fréquence. Un terme rare peut être nécessaire en contexte spécialisé, et un mot courant peut être inexact dans une consigne. Utilisez les nombres comme indices contextualisés, sans les transformer en classement littéraire.",
+      "examples": [
+        "Une fréquence de 12 par million n’est pas un pourcentage de lecteurs connaissant le mot.",
+        "Une valeur élevée dans les sous-titres peut refléter des échanges dialogués différents des livres.",
+        "Une case sans donnée doit rester distincte d’une valeur numérique nulle."
+      ],
+      "keywords": [
+        "frequences",
+        "corpus"
+      ],
+      "sourceURLs": [
+        "https://openlexicon.fr/datasets-info/Lexique383/README-Lexique.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "cooccurrences-collocations",
+      "title": "Cooccurrences et associations de mots",
+      "category": "Lexicologie",
+      "summary": "Distinguer proximité dans un exemple, association habituelle et relation syntaxique.",
+      "body": "Deux mots cooccurrent lorsqu’ils apparaissent ensemble dans l’unité choisie pour le comptage : une phrase, un exemple ou une fenêtre de mots, selon la méthode. Cette unité doit être connue. Un compte de cooccurrence ne démontre pas, à lui seul, que les deux mots forment une expression, entretiennent une relation grammaticale ou se remplacent l’un l’autre.\n\nUne collocation renvoie à une association habituelle dans des usages. Pour la reconnaître, on examine les constructions et des exemples variés, pas seulement une proximité fréquente. Un nom de personne récurrent dans plusieurs citations peut produire un compte élevé sans former d’association lexicale utile. Des exemples dupliqués ou des textes très représentés peuvent également peser sur le résultat.\n\nPour rédiger, ouvrez les concordances et vérifiez la relation dans leur contexte. Une association nominale, un verbe et son objet ou une formule figée ne s’emploient pas de la même façon. Préservez la distinction des sens : deux homographes peuvent contribuer au même compte si la méthode ne les sépare pas. Un nombre issu des premiers exemples examinés reste exact dans ce périmètre, sans représenter nécessairement tout le corpus ni le français en général. Les exemples attestent des usages ; ils ne garantissent pas leur adéquation à votre phrase.",
+      "examples": [
+        "Dans un exemple contenant « rive » et « nuit », la présence des deux mots ne suffit pas à former une expression.",
+        "Plusieurs citations identiques peuvent augmenter un compte sans multiplier les contextes indépendants.",
+        "Avant de reprendre une association, vérifiez sa construction et le sens du mot recherché."
+      ],
+      "keywords": [
+        "cooccurrences",
+        "collocations"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "phonemes-homophones",
+      "title": "Prononciations, homophones et rimes",
+      "category": "Lexicologie",
+      "summary": "Comparer les sons dans le système de transcription annoncé.",
+      "body": "Une recherche phonétique compare des prononciations représentées dans une source. Elle dépend du système de transcription, des variantes retenues et des graphies couvertes. Deux chaînes visuellement proches ne représentent pas toujours les mêmes sons si elles appartiennent à des systèmes différents. L’alphabet phonétique international et l’encodage utilisé par Lexique ne doivent donc pas être mélangés sans conversion explicite.\n\nDes homophones ont une même prononciation dans l’usage considéré, tout en pouvant présenter des graphies, des catégories ou des sens différents. Les variantes régionales ou contextuelles peuvent changer les correspondances. Une recherche sans prononciation disponible ne permet pas de conclure qu’aucun homophone n’existe ; elle décrit simplement la couverture de la base consultée.\n\nLa rime compare une finale sonore selon des critères propres à la versification ou à la recherche proposée. Elle ne se réduit pas aux dernières lettres et ne se confond pas avec l’homophonie du mot entier. Pour écrire un vers, écoutez également le rythme, les liaisons possibles et la lecture réelle de la phrase. Pour corriger une confusion, revenez à la fonction et au sens attendus : une équivalence de sons ne rend pas deux mots interchangeables dans une construction.",
+      "examples": [
+        "« Verre » et « vert » peuvent partager leur prononciation sans remplir le même rôle grammatical.",
+        "Deux mots terminés par les mêmes lettres ne produisent pas nécessairement la même finale sonore.",
+        "Une absence de transcription dans la source n’est pas une preuve d’absence de prononciation."
+      ],
+      "keywords": [
+        "phonemes",
+        "homophones"
+      ],
+      "sourceURLs": [
+        "https://openlexicon.fr/datasets-info/Lexique383/README-Lexique.html"
+      ],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    },
+    {
+      "id": "relecture-interpretation",
+      "title": "Évaluer une observation sur le sens",
+      "category": "Rédaction",
+      "summary": "Revenir aux preuves textuelles et conserver les nuances avant de modifier.",
+      "body": "Une observation sur le sens propose une lecture, pas une correction automatique. Elle peut repérer un référent hésitant, une transition insuffisamment expliquée ou deux affirmations apparemment incompatibles. La première étape consiste à retrouver les passages cités et à vérifier que l’observation porte bien sur eux, dans leur contexte complet.\n\nPosez ensuite une question concrète : quelle information manque au lecteur, quelle relation reste indécise, quelle interprétation contredirait votre intention ? Une négation, une condition ou un marqueur de probabilité peuvent suffire à expliquer une différence apparente. Un texte rapportant deux points de vue peut légitimement contenir des affirmations opposées. De même, une critique ferme n’est pas nécessairement un défaut de ton.\n\nSi une modification semble utile, vérifiez ce qu’elle conserve : auteur du propos, faits exprimés, degré de certitude, personnes concernées et conditions d’application. Une reformulation plus fluide peut être moins fidèle si elle ajoute un engagement ou efface une réserve. Enfin, séparez la cohérence interne du texte et la vérification de faits externes. Une citation exacte garantit seulement la localisation de la preuve, pas la justesse de l’interprétation. L’absence d’observation ne certifie pas non plus l’absence de difficulté.",
+      "examples": [
+        "« Le devis pourrait augmenter » ne contredit pas nécessairement « aucun nouveau montant n’est encore confirmé ».",
+        "Un article peut rapporter un désaccord entre deux personnes sans adopter les deux positions.",
+        "Avant de remplacer un pronom, vérifiez si le passage précédent identifie déjà clairement son référent."
+      ],
+      "keywords": [
+        "relecture",
+        "interpretation"
+      ],
+      "sourceURLs": [],
+      "provenance": "Texte et exemples originaux de Sillage ; les références vérifient les conventions, sans reproduction de leur texte."
+    }
+  ]
+}

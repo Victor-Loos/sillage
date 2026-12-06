@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "manifest": "../syntax-manifest.json",
+  "defaultProfile": "accurate",
+  "models": {
+    "accurate": {
+      "name": "fr_dep_news_trf",
+      "version": "3.8.0",
+      "license": "LGPL-LR",
+      "sourceURL": "https://github.com/explosion/spacy-models/releases/tag/fr_dep_news_trf-3.8.0",
+      "artifactURL": "https://github.com/explosion/spacy-models/releases/download/fr_dep_news_trf-3.8.0/fr_dep_news_trf-3.8.0-py3-none-any.whl",
+      "sha256": "df243e539bbc365390744a411aa574fb03eb2ee2f948cf6149ad722c59ab419b",
+      "sizeBytes": 397740844,
+      "publishedMetrics": {
+        "pos_acc": 0.9892772451,
+        "morph_acc": 0.9816475925,
+        "dep_uas": 0.9495919903,
+        "dep_las": 0.9282490452,
+        "lemma_acc": 0.9173859433
+      }
+    },
+    "balanced": {
+      "name": "fr_core_news_md",
+      "version": "3.8.0",
+      "license": "LGPL-LR",
+      "sourceURL": "https://github.com/explosion/spacy-models/releases/tag/fr_core_news_md-3.8.0",
+      "artifactURL": "https://github.com/explosion/spacy-models/releases/download/fr_core_news_md-3.8.0/fr_core_news_md-3.8.0-py3-none-any.whl",
+      "sha256": "8a70d090a54ef77525c3ffa6a6195b9d365f2cf369ae1cd84ede93f3d709079e",
+      "sizeBytes": 45836173,
+      "publishedMetrics": {
+        "pos_acc": 0.9712960577,
+        "morph_acc": 0.9635623357,
+        "dep_uas": 0.8963880528,
+        "dep_las": 0.8587466003,
+        "lemma_acc": 0.912351007
+      }
+    }
+  },
+  "runtime": {
+    "python": "CPython 3.12 ABI cp312",
+    "torchLinuxIndex": "https://download.pytorch.org/whl/cpu/torch/",
+    "torchMacMetadata": "https://pypi.org/pypi/torch/2.6.0/json",
+    "curatedMetadata": "https://pypi.org/pypi/spacy-curated-transformers/0.3.1/json",
+    "offlineLoading": "spaCy load/from_disk restores serialized CamemBERT encoder and sentencepiece tokenizer; training initialize/HF loaders are never called.",
+    "notices": [
+      {
+        "package": "spacy-curated-transformers",
+        "version": "0.3.1",
+        "license": "MIT",
+        "sourceURL": "https://pypi.org/project/spacy-curated-transformers/0.3.1/",
+        "file": "spacy-curated-transformers-LICENSE",
+        "sha256": "e4f2431f403ea0d20d108bbe1f0615a4ca3b6b765e2dbafae93908d3986d153a",
+        "archivePath": "spacy_curated_transformers-0.3.1.dist-info/licenses/LICENSE"
+      },
+      {
+        "package": "curated-transformers",
+        "version": "0.1.1",
+        "license": "MIT",
+        "sourceURL": "https://pypi.org/project/curated-transformers/0.1.1/",
+        "file": "curated-transformers-LICENSE",
+        "sha256": "e4f2431f403ea0d20d108bbe1f0615a4ca3b6b765e2dbafae93908d3986d153a",
+        "archivePath": "curated_transformers-0.1.1.dist-info/LICENSE"
+      },
+      {
+        "package": "curated-tokenizers",
+        "version": "0.0.9",
+        "license": "MIT",
+        "sourceURL": "https://pypi.org/project/curated-tokenizers/0.0.9/",
+        "file": "curated-tokenizers-LICENSE",
+        "sha256": "49d8fef96cd92719cb5242ef4c4f954edc008a46fcf7caabecae14dbcc444b50",
+        "archivePath": "curated_tokenizers-0.0.9.dist-info/LICENSE"
+      },
+      {
+        "package": "regex",
+        "version": "2024.11.6",
+        "license": "Apache-2.0 AND CNRI-Python",
+        "sourceURL": "https://pypi.org/project/regex/2024.11.6/",
+        "file": "regex-LICENSE.txt",
+        "sha256": "bff55ef4cdcc8c14ce259f8e8ab60e264418440d6335f4dc138273fbd506144d",
+        "archivePath": "regex-2024.11.6.dist-info/LICENSE.txt"
+      },
+      {
+        "package": "protobuf",
+        "version": "3.20.3",
+        "license": "BSD-3-Clause",
+        "sourceURL": "https://pypi.org/project/protobuf/3.20.3/",
+        "file": "protobuf-LICENSE",
+        "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+        "archivePath": "protobuf-3.20.3.dist-info/LICENSE"
+      },
+      {
+        "package": "networkx",
+        "version": "3.4.2",
+        "license": "BSD-3-Clause",
+        "sourceURL": "https://pypi.org/project/networkx/3.4.2/",
+        "file": "networkx-LICENSE.txt",
+        "sha256": "5b433b90f755eb9bbd06feff1d1a4f5f232c5208a185694199e45fa95d762792",
+        "archivePath": "networkx-3.4.2.dist-info/LICENSE.txt"
+      },
+      {
+        "package": "fsspec",
+        "version": "2025.3.0",
+        "license": "BSD-3-Clause",
+        "sourceURL": "https://pypi.org/project/fsspec/2025.3.0/",
+        "file": "fsspec-LICENSE",
+        "sha256": "2dc35496ce53a7307915c008a844aad53e772b49b34cdd00445067691407ec94",
+        "archivePath": "fsspec-2025.3.0.dist-info/licenses/LICENSE"
+      },
+      {
+        "package": "filelock",
+        "version": "3.18.0",
+        "license": "Unlicense",
+        "sourceURL": "https://pypi.org/project/filelock/3.18.0/",
+        "file": "filelock-LICENSE",
+        "sha256": "88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd",
+        "archivePath": "filelock-3.18.0.dist-info/licenses/LICENSE"
+      },
+      {
+        "package": "sympy",
+        "version": "1.13.1",
+        "license": "BSD-3-Clause",
+        "sourceURL": "https://pypi.org/project/sympy/1.13.1/",
+        "file": "sympy-LICENSE",
+        "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286",
+        "archivePath": "sympy-1.13.1.dist-info/LICENSE"
+      },
+      {
+        "package": "mpmath",
+        "version": "1.3.0",
+        "license": "BSD-3-Clause",
+        "sourceURL": "https://pypi.org/project/mpmath/1.3.0/",
+        "file": "mpmath-LICENSE",
+        "sha256": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7",
+        "archivePath": "mpmath-1.3.0.dist-info/LICENSE"
+      },
+      {
+        "package": "torch",
+        "version": "2.6.0",
+        "license": "BSD-3-Clause",
+        "sourceURL": "https://pypi.org/project/torch/2.6.0/",
+        "file": "torch-LICENSE",
+        "sha256": "68a9c1b6e95c97f05201cdb83aa072663a586e602c650a52551bc9379f55e3b9",
+        "archivePath": "torch-2.6.0.dist-info/LICENSE"
+      },
+      {
+        "package": "torch",
+        "version": "2.6.0",
+        "license": "BSD-3-Clause",
+        "sourceURL": "https://pypi.org/project/torch/2.6.0/",
+        "file": "torch-NOTICE",
+        "sha256": "c2cc7bf0caec7652c2b460a8a470bea1677f241e4ab8e431df34cf17f5a9fec0",
+        "archivePath": "torch-2.6.0.dist-info/NOTICE"
+      },
+      {
+        "package": "sentencepiece",
+        "version": "0.2.0",
+        "license": "Apache-2.0",
+        "file": "sentencepiece-LICENSE",
+        "sourceURL": "https://raw.githubusercontent.com/google/sentencepiece/v0.2.0/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "reason": "The published wheel omits a license file; retain the upstream version-tagged notices."
+      }
+    ]
+  }
+}

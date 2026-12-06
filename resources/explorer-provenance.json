@@ -1,0 +1,61 @@
+{
+  "database_sha256": "df6ad2e19a31063943a64968c6b7ee9e5f1d3dc43d7f6f4248424a1ba16c9bf2",
+  "lexicon_fingerprint": "82d9dc537c9b2c9b063caa43cc904ae389e99a3e88381a44512741ac03edc3c5",
+  "license": "CC BY-SA 4.0",
+  "modifications": "Notices originales décompressées en flux ; index des graphies, définitions, étiquettes et rimes. Lexique TSV indexé sans estimation ni somme des fréquences. Dates transcrites avec incertitude, sans assertion d’attestation initiale.",
+  "sources": {
+    "lexique": {
+      "attribution": "Boris New, Christophe Pallier et collaborateurs ; Lexique 3.83 / OpenLexicon",
+      "bytes": 25850780,
+      "documentation_sha256": "196c28d8ac0de487fafaf87837e759c57b42af127b4780837e9f6eedd17dd7d0",
+      "documentation_url": "https://openlexicon.fr/datasets-info/Lexique383/README-Lexique.html",
+      "frequency_columns": {
+        "books": "freqlivres",
+        "lemma_books": "freqlemlivres",
+        "lemma_subtitles": "freqlemfilms2",
+        "subtitles": "freqfilms2"
+      },
+      "frequency_unit": "occurrences per million corpus tokens",
+      "id": "Lexique383",
+      "license": "CC BY-SA 4.0",
+      "license_statement_url": "https://openlexicon.fr/datasets-info/Lexique383/README-Lexique.html#license",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "manual_sha256": "5fdf100c650cc001e090d9373911aceeefada8baa3e46cdcb5a8c35668330269",
+      "manual_url": "https://openlexicon.fr/datasets-info/Lexique383/Manuel_Lexique.3.pdf",
+      "name": "Lexique 3.83",
+      "notice": "La page OpenLexicon de cette version annonce CC BY-SA 4.0. Le bandeau générique lexique.org annonce une autre licence ; la notice versionnée OpenLexicon est conservée comme référence de la version 3.83. URL mutable : le SHA-256 fait foi.",
+      "publications": [
+        "New, Pallier, Brysbaert & Ferrand (2004), Lexique 2: A New French Lexical Database, BRMIC 36(3), 516–524.",
+        "New, Brysbaert, Véronis & Pallier (2007), The use of film subtitles to estimate word frequencies, Applied Psycholinguistics 28(4), 661–677, doi:10.1017/S014271640707035X."
+      ],
+      "retrieved_date": "2026-10-23",
+      "sha256": "637ba37a767a66679c48371d673ece50cbf541b49a4e40e598963d4f3fbce52b",
+      "url": "https://www.lexique.org/databases/Lexique383/Lexique383.tsv"
+    },
+    "wiktionnaire": {
+      "archive_bytes": 736596796,
+      "attribution": "Contributeurs du Wiktionnaire francophone ; extraction Kaikki / Wiktextract (Tatu Ylonen et contributeurs)",
+      "dump_date": "2026-10-01",
+      "extraction_date": "2026-10-20",
+      "history_url": "https://fr.wiktionary.org/w/index.php?title={word}&action=history",
+      "id": "frwiktionary-kaikki",
+      "language": "fr",
+      "license": "CC BY-SA 4.0",
+      "license_statement_url": "https://fr.wiktionary.org/wiki/Wiktionnaire:Licence",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "metadata_url": "https://kaikki.org/frwiktionary/rawdata.html",
+      "modifications": "Filtrage lang_code=fr ; projection du protocole ; indexation sans accents, formes et rimes phonétiques ; notices brutes conservées.",
+      "name": "Wiktionnaire français — contributeurs ; extraction Kaikki / Wiktextract",
+      "notice": "URL mutable ; le SHA-256 fait foi. Conserver cette archive locale pour reproduire exactement cette version.",
+      "retrieved_date": "2026-10-22",
+      "sha256": "3400def4f463dbbdea4b7093c0a7c3da80f7578b596f5d4d5b30aeed06a46bf9",
+      "source_url": "https://fr.wiktionary.org/",
+      "url": "https://kaikki.org/frwiktionary/raw-wiktextract-data.jsonl.gz",
+      "wiktextract_commits": [
+        "c1bb342",
+        "6f96ddf"
+      ]
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+  "id": "frwiktionary-kaikki",
+  "url": "https://kaikki.org/frwiktionary/raw-wiktextract-data.jsonl.gz",
+  "metadata_url": "https://kaikki.org/frwiktionary/rawdata.html",
+  "dump_date": "2026-10-01",
+  "extraction_date": "2026-10-20",
+  "retrieved_date": "2026-10-25",
+  "wiktextract_commits": [
+    "c1bb342",
+    "6f96ddf"
+  ],
+  "sha256": "3400def4f463dbbdea4b7093c0a7c3da80f7578b596f5d4d5b30aeed06a46bf9",
+  "archive_bytes": 736596796,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "license_statement_url": "https://fr.wiktionary.org/wiki/Wiktionnaire:Licence",
+  "notice": "URL mutable ; le SHA-256 fait foi. Conserver cette archive locale pour reproduire exactement cette version."
+}

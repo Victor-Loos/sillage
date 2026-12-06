@@ -1,0 +1,30 @@
+{
+  "id": "m1-16gb",
+  "modelFile": "Ministral-3-8B-Instruct-2512-Q5_K_M.gguf",
+  "contextSize": 8192,
+  "batchSize": 256,
+  "microBatchSize": 128,
+  "timeoutSeconds": 300,
+  "temperature": 0.05,
+  "acceleration": "metal",
+  "estimatedMemory": {
+    "modelBytes": 6059268512,
+    "processGiB": {
+      "min": 8,
+      "max": 11
+    },
+    "targetUnifiedGiB": 16,
+    "measured": false,
+    "note": "Estimation poids, cache KV et buffers à 8192 tokens ; macOS et les autres applications s’ajoutent. À mesurer sur le Mac cible."
+  },
+  "provenance": {
+    "repository": "mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+    "revision": "0102285ad796bd99af90f58de616092e5630e970",
+    "quantization": "Q5_K_M",
+    "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/0102285ad796bd99af90f58de616092e5630e970/Ministral-3-8B-Instruct-2512-Q5_K_M.gguf",
+    "sizeBytes": 6059268512,
+    "sha256": "7a5454127ec772e2389f0e71a77fedb88b83d4366d8a69facd0cfd0898f04d35",
+    "license": "Apache-2.0",
+    "modelCardURL": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF/resolve/0102285ad796bd99af90f58de616092e5630e970/README.md"
+  }
+}

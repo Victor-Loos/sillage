@@ -1,0 +1,26 @@
+Emblème de Sillage
+==================
+
+Le fleuron ❧ (U+2767) était le signe affiché dans la première interface.
+L’utilisateur a choisi cet emblème pour l’application, sans logo dans sa barre.
+Le feuillage conserve les courbes du fleuron initial, issues du glyphe uni2767
+de DejaVu Sans 2.37. La tige est redessinée selon le croquis de l’utilisateur :
+elle descend en boucle allongée sous le croisement gauche, puis remonte vers
+le feuillage. Le mouvement en S vient de cette tige elle-même. La branche est
+un contour plein dessiné à largeur variable, avec une extrémité progressivement
+évasée avec modération, à coupe oblique légèrement concave évoquant l’attache
+du pétiole à l’arbre, une boucle asymétrique et un
+épaississement vers le feuillage. Les deux contours sont remplis
+séparément ; aucun trait d’épaisseur uniforme ne construit la tige.
+Ce dessin interprète le croquis ; ce n’est pas la récupération du dessin original
+exact. Les courbes de Bézier cubiques normalisées permettent un rendu indépendant
+des polices installées. Les images fournies servent de références ; elles ne sont
+pas agrandies ni utilisées comme source des pixels de l’icône.
+
+La couleur du signe est #286347 ; le support macOS est #F2F3F1. Le fond extérieur
+est transparent. La licence de la police source est conservée dans
+LICENSE-DejaVu.txt (modifications DejaVu dans le domaine public).
+
+Source vectorielle : fleuron.json. Sillage.svg et les rendus PNG/ICNS utilisent
+ce même tracé. tools/make-icon.swift produit l’iconset macOS depuis fleuron.json,
+sans police ni bibliothèque supplémentaire. Aucun actif d’Antidote n’est utilisé.

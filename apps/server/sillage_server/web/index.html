@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#285b43"><meta name="description" content="Un outil d'aide à la rédaction en français : texte annoté, dictionnaire, guides et historique local.">
+  <title>Sillage : aide à la rédaction en français</title>
+  <link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/references.css">
+  <script type="module" src="/static/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#workspace">Aller à l’éditeur</a>
+<header class="app-header"><a class="brand" href="/">Sillage<span>Aide à la rédaction</span></a><div class="header-actions"><span id="server-state" class="server-state">Connexion…</span><button id="connection-open" class="quiet-button" type="button">Connexion et API</button></div></header>
+<div class="app-shell">
+  <aside class="app-sidebar" aria-label="Navigation principale">
+    <nav class="workspace-tabs" aria-label="Espaces de travail"><button id="tab-writing" class="workspace-tab active" aria-current="page" type="button"><span aria-hidden="true">✎</span>Rédaction</button><button id="tab-dictionary" class="workspace-tab" type="button"><span aria-hidden="true">Aa</span>Dictionnaire</button><button id="tab-guides" class="workspace-tab" type="button"><span aria-hidden="true">☷</span>Guides</button><button id="tab-history" class="workspace-tab" type="button"><span aria-hidden="true">↶</span>Historique</button></nav>
+    <button id="new-document" class="new-document" type="button">＋ Nouveau texte</button>
+    <section class="recent-documents" aria-labelledby="recent-heading"><h2 id="recent-heading">Textes récents</h2><div id="recent-list"></div></section>
+    <div class="sidebar-foot"><p id="storage-state">Enregistrement dans ce navigateur</p><button id="preferences-open" type="button" class="text-button">Préférences de rédaction</button></div>
+  </aside>
+  <main id="workspace" tabindex="-1">
+    <section id="panel-writing" aria-label="Rédaction du texte">
+      <div class="workspace-heading"><div class="heading-copy"><input id="document-title" aria-label="Titre du texte" maxlength="120" placeholder="Sans titre" value="Sans titre"><p id="document-state">Votre espace de rédaction</p></div><div class="heading-actions"><button id="new-document-mobile" type="button" class="quiet-button mobile-new">Nouveau</button><button id="import-open" type="button" class="quiet-button">Importer</button><input id="file-input" type="file" accept=".txt,.md,.markdown,text/plain,text/markdown" hidden><button id="demo" type="button" class="quiet-button">Essayer un exemple</button><button id="analyze" type="button" class="primary-button" disabled>Analyser le texte</button></div></div>
+      <div class="workbench">
+        <section class="writing-pane" aria-label="Votre texte">
+          <div class="document-toolbar"><div class="view-switch" role="group" aria-label="Vue du texte"><button id="view-edit" type="button" class="view-button active" aria-pressed="true">Écrire</button><button id="view-review" type="button" class="view-button" aria-pressed="false" disabled>Réviser <span id="review-count"></span></button></div><div class="document-actions"><button id="undo" type="button" class="text-button" disabled>Annuler</button><button id="copy" type="button" class="text-button" disabled>Copier</button><button id="download" type="button" class="text-button" disabled>Exporter</button></div></div>
+          <label class="sr-only" for="editor">Texte à vérifier</label><textarea id="editor" spellcheck="false" placeholder="Collez votre texte, ou commencez à écrire…" aria-describedby="editor-help"></textarea>
+          <div id="annotated-text" class="annotated-text" role="document" aria-label="Texte annoté, cliquez sur un passage signalé" tabindex="0" hidden></div>
+          <div class="document-footer"><span id="editor-count">0 mot</span><span id="analysis-state" role="status">À votre rythme.</span></div>
+          <p id="editor-help" class="editor-help">L’analyse est lancée uniquement à votre demande. Les passages signalés deviennent cliquables dans la vue Réviser.</p>
+        </section>
+        <aside class="revision-pane" aria-label="Corrections et pistes de relecture">
+          <div class="revision-heading"><h2>Relecture <span id="issue-total" class="issue-total" hidden></span></h2><button id="preferences-inline" class="text-button" type="button">Réglages</button></div>
+          <div id="revision-filters" class="revision-filters" hidden><label for="category-filter" class="sr-only">Catégorie de détection</label><select id="category-filter"><option value="all">Toutes les catégories</option><option value="spelling">Orthographe</option><option value="grammar">Grammaire</option><option value="typography">Typographie</option><option value="style">Style</option><option value="repetition">Répétitions</option><option value="inclusive">Inclusivité</option></select><label for="severity-filter" class="sr-only">Niveau de détection</label><select id="severity-filter"><option value="all">Tous les niveaux</option><option value="error">Erreurs</option><option value="warning">À vérifier</option><option value="info">Conseils</option></select></div>
+          <div id="issue-navigation" class="issue-navigation" hidden><span id="issue-position"></span><div><button id="previous-issue" type="button" class="icon-button" aria-label="Détection précédente">↑</button><button id="next-issue" type="button" class="icon-button" aria-label="Détection suivante">↓</button></div></div>
+          <div id="correction-detail" class="correction-detail" aria-live="polite"><div class="empty-review"><span class="fleuron" aria-hidden="true">❧</span><h3>Un regard sur chaque mot.</h3><p>Analysez votre texte : tous les passages à revoir apparaîtront directement dans la page.</p></div></div>
+          <div id="issue-list" class="issue-list" aria-label="Liste des détections"></div>
+          <p class="revision-footnote">Langue <i class="legend-dot grammar"></i> · Typographie <i class="legend-dot typography"></i> · Style <i class="legend-dot style"></i><br>Une piste de style n’est pas nécessairement une faute.</p>
+        </aside>
+      </div>
+    </section>
+    <section id="panel-dictionary" aria-label="Dictionnaire" hidden></section>
+    <section id="panel-guides" aria-label="Guides de langue" hidden></section>
+    <section id="panel-history" aria-labelledby="history-title" hidden>
+      <div class="workspace-heading"><div><h1 id="history-title">Retrouver ses textes.</h1><p>Vos brouillons et versions restent dans ce navigateur, sur cet appareil.</p></div><button id="clear-history" type="button" class="quiet-button danger-text">Effacer l’historique</button></div>
+      <div class="history-controls"><label><input id="history-enabled" type="checkbox" checked> Enregistrer mes textes dans ce navigateur</label><p id="history-retention">Jusqu’à 20 textes et 10 versions par texte, dans la limite de l’espace disponible.</p></div>
+      <div class="history-workspace"><div id="history-list" class="history-list" aria-label="Textes enregistrés"></div><article id="history-detail" class="history-detail"><div class="reference-empty">Choisissez un texte pour consulter ses versions.</div></article></div>
+    </section>
+  </main>
+</div>
+<div id="notice" class="notice" role="status" aria-live="polite" hidden><span id="notice-text"></span><button id="notice-close" type="button" aria-label="Fermer le message">×</button></div>
+<dialog id="preferences-dialog" aria-labelledby="preferences-title"><form method="dialog" class="dialog-close-form"><button class="quiet-button" type="submit">Fermer</button></form><h2 id="preferences-title">Préférences de rédaction</h2><p>Ces choix s’appliquent à ce texte. Une nouvelle analyse les prendra en compte.</p><div class="option-switches"><label><input id="option-style" type="checkbox" checked> Conseils de style et répétitions</label><label><input id="option-typography" type="checkbox" checked> Vérification typographique</label><label><input id="option-reform" type="checkbox"> Graphie rectifiée de 1990</label></div><div class="option-fields"><label for="ignored-words">Mots à ignorer<textarea id="ignored-words" rows="3" placeholder="Un mot par ligne"></textarea></label><label for="ignored-rules">Règles à ignorer<textarea id="ignored-rules" rows="3" placeholder="Un identifiant par ligne"></textarea></label></div></dialog>
+<dialog id="connection-dialog" aria-labelledby="connection-title"><form method="dialog" class="dialog-close-form"><button class="quiet-button" type="submit">Fermer</button></form><h2 id="connection-title">Connexion à Sillage</h2><p>Vos textes sont analysés par le serveur qui fournit cette page, uniquement à votre demande. L’historique reste dans votre navigateur.</p><form id="connection-form"><label for="api-token">Jeton d’accès au serveur</label><input id="api-token" type="password" autocomplete="off" spellcheck="false" placeholder="Jeton Bearer, si nécessaire"><p class="subtle">Le jeton reste uniquement en mémoire et n’est jamais enregistré dans l’historique.</p><button class="primary-button" type="submit">Utiliser cette connexion</button></form><div class="integration-info"><h3>Applications et assistants</h3><p><a href="/docs" target="_blank" rel="noopener">Documentation de l’API HTTP</a></p><p>MCP : <code id="mcp-url">/mcp</code></p></div></dialog>
+</body></html>
